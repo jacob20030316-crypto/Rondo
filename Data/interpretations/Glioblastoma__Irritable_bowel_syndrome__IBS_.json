@@ -1,0 +1,16 @@
+{
+ "pair_id": "Glioblastoma||Irritable_bowel_syndrome_(IBS)",
+ "programme": "MUC1 and ELF4 form a mucosal-epithelial barrier / innate-cytotoxic immune signaling axis: MUC1 is the membrane mucin that sets epithelial barrier state and modulates local immune recognition, while ELF4 is the ETS-domain factor whose target set (CXCL8, GZMB, PRF1, FASLG, NOS2) drives innate and cytotoxic-lymphocyte effector output at that same epithelial-immune interface.",
+ "carrying_factors": [
+  "MUC1",
+  "ELF4"
+ ],
+ "role_in_a": "In glioblastoma, MUC1 overexpression tracks tumor malignancy and modulates the local immune response, and ELF4 is described as active in glioblastoma physiology, consistent with the same barrier-glycoprotein/innate-effector programme being redeployed at the tumor-immune interface rather than at a true epithelium.",
+ "role_in_b": "In IBS, ELF4 is proposed as a functional regulator and candidate treatment target, and MUC1 sits among mucin loci implicated by GWAS in GI disease including IBS, fitting the role this axis plays elsewhere: setting gut mucosal barrier integrity and innate/cytotoxic tone.",
+ "shared_axis": "Both tissues depend on an epithelial or epithelial-like barrier interface policed by innate and cytotoxic immune signaling; the same MUC1 barrier-glycoprotein / ELF4 innate-effector programme could be reused to set barrier and local immune tone in gut mucosa for IBS and in the tumor-microenvironment interface for glioblastoma, without implying the two diseases share a common origin.",
+ "verdict": "supported",
+ "support_strength": "moderate",
+ "reasoning": "Both carrying factors have independent literature or Open Targets grounding in glioblastoma, and both also surface on the IBS side (one review flagged as concerning both diseases), so the pairing is more than a coincidence of the recurrence statistic. But the IBS-side evidence is indirect (a peptic-ulcer GWAS that merely implicates GI disease loci, a review calling ELF4 a candidate target) rather than a direct study of this axis operating in both diseases, so the connection still leans on reasoning more than on retrieved fact, keeping strength moderate rather than strong.",
+ "support": "PMID 42023635 — MUC1 overexpression in glioma correlates with malignancy and poor prognosis; PMID 39889447 — MUC1/MUC4 expression triggers immune response in glioma; PMID 33608531 — GWAS of peptic ulcer disease implicates MUC1-linked GI disease loci including IBS; PMID 40083328 — review places ELF4 in glioblastoma-relevant physiology and disease; PMID 41300273 — review of ELF4 biology and treatment potential, noted to concern both glioblastoma and IBS; PMID 39976696 — ELF4 X-linked deficiency phenotype relevant to GI/immune presentation in IBS.",
+ "how_to_falsify": "In matched glioblastoma tumor-microenvironment samples and IBS colonic mucosal biopsies, test whether MUC1 and ELF4 co-regulate the same effector set (CXCL8, GZMB, PRF1, FASLG, NOS2) by ChIP/knockdown; if ELF4 loss does not shift innate/cytotoxic gene expression in either tissue, or MUC1 loss does not alter barrier/immune-modulatory output in both, the shared-axis claim fails."
+}

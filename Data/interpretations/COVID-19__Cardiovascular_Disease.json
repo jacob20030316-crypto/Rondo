@@ -1,0 +1,20 @@
+{
+ "pair_id": "COVID-19||Cardiovascular_Disease",
+ "programme": "DNMT3A-gated hematopoietic progenitor identity, with lineage-commitment output shaped by MYB, LMO2, BCL11B, GATA3 and RUNX3: DNMT3A normally silences stem/progenitor-identity genes (MYB, LMO2) as HSPCs exit self-renewal; when that silencing fails, as in DNMT3A-mutant clonal hematopoiesis, MYB and LMO2 persist and bias clonal output, while the canonical thymocyte lineage-commitment set BCL11B, GATA3 and RUNX3 (BCL11B for T-lineage commitment/Treg identity via FOXP3, GATA3 for the Th2/early-T programme, RUNX3 antagonizing GATA3 to drive the CD8/Th1 branch) executes the downstream lymphoid decision on that biased progenitor pool.",
+ "carrying_factors": [
+  "DNMT3A",
+  "MYB",
+  "LMO2",
+  "BCL11B",
+  "GATA3",
+  "RUNX3"
+ ],
+ "role_in_a": "In COVID-19, DNMT3A-mutant clonal hematopoiesis is directly evidenced here as altering neutrophil migration and producing divergent immune trajectories compared with TET2-mutant clones (PMID 42497960, PMID 39631069) — i.e. a clonally skewed, DNMT3A-defective progenitor pool feeding an exaggerated or mis-tuned innate/lymphoid response during infection, with the MYB/LMO2 progenitor axis and the BCL11B/GATA3/RUNX3 lymphoid-commitment axis as the machinery that pool differentiates through.",
+ "role_in_b": "In cardiovascular disease, DNMT3A-driven clonal hematopoiesis of indeterminate potential (CHIP) is placed here as a recognized cardiometabolic risk factor (PMID 41516113), consistent with the broader field's model of clonally expanded, inflammation-biased blood output driving atherosclerotic and cardiometabolic pathology.",
+ "shared_axis": "A single somatic lesion in blood stem cells — DNMT3A loss-of-function — would bias hematopoietic differentiation toward retained progenitor identity (MYB, LMO2) and skewed lymphoid commitment (BCL11B, GATA3, RUNX3), producing a chronically pro-inflammatory blood-cell output that simultaneously raises cardiovascular risk and predisposes to a dysregulated response during acute infection such as COVID-19.",
+ "verdict": "supported",
+ "support_strength": "moderate",
+ "reasoning": "DNMT3A is independently and directly placed in both diseases by the retrieved record, and DNMT3A-gated hematopoietic lineage commitment is a real, nameable module built from the other five factors' well-characterized roles (MYB/LMO2 in progenitor identity, BCL11B/GATA3/RUNX3 in T-lineage commitment). But the retrieved record itself does not place MYB, LMO2, BCL11B, GATA3 or RUNX3 in either disease — their Open Targets associations are absent or unremarkable, and the reader's notes confirm their retrieved papers are off-topic — so the connection for five of the six carrying factors rests on canonical hematopoiesis biology rather than on anything retrieved here.",
+ "support": "PMID 42497960 — DNMT3A loss-of-function drives aberrant neutrophil migration, placing DNMT3A in COVID-19-relevant innate immune dysfunction. PMID 39631069 — single-cell multiomics show DNMT3A-mutant clonal hematopoiesis has effects divergent from TET2-mutant clones in a COVID-relevant setting. PMID 41516113 — review placing DNMT3A-driven clonal hematopoiesis (CHIP) as a cardiometabolic/cardiovascular disease risk factor.",
+ "how_to_falsify": "In matched cohorts with paired CHIP genotyping, test whether DNMT3A-mutant clone size (VAF) correlates with both COVID-19 severity/neutrophil phenotype and incident cardiovascular events; absence of that correlation would break the shared-axis claim. Separately, ATAC-seq/RNA-seq across HSPC differentiation in DNMT3A-mutant versus wild-type clones should show retained accessibility/expression at MYB and LMO2 with altered induction of BCL11B/GATA3/RUNX3 during lymphoid commitment — if DNMT3A loss does not measurably perturb this progenitor-to-lineage transcriptional switch, the mechanistic account is wrong."
+}

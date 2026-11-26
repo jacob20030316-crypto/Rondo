@@ -1,0 +1,64 @@
+{
+  "agent_id": "geo",
+  "version": "1.0",
+  "is_generated": false,
+  "generated_at": null,
+  "action_units": [
+    {
+      "name": "Initial Data Loading",
+      "instruction": "\n1. Identify the paths to the SOFT file and the matrix file inside the cohort directory by string matching.\n2. Obtain dataset background information and the clinical dataframe `clinical_data` from the matrix file. Extract \n   relevant text lines by prefix matching. For background information, use prefixes '!Series_title', '!Series_summary', \n   and '!Series_overall_design'; for clinical data, use prefixes '!Sample_geo_accession' and \n   '!Sample_characteristics_ch1'.\n3. To have a quick overview of the clinical features and their values, create a Python dictionary storing the unique \n   values of each row (feature) of `clinical_data`. To prevent overwhelming output, limit the number of unique values \n   shown per feature to a reasonable threshold.\n4. Explicitly print out all the background information and the sample characteristics dictionary.\n",
+      "metadata": {
+        "requires_domain_knowledge": false,
+        "no_history": false
+      }
+    },
+    {
+      "name": "Dataset Analysis and Clinical Feature Extraction",
+      "instruction": "As a biomedical research team, we are preparing this cohort for gene regulatory network analysis. Review the background and sample records from the previous step.\n1. Determine whether human gene expression data are available. Pure miRNA or methylation data are not suitable; report this and stop if no expression data exist.\n2. Build `clinical_features` with sample accessions as its index and one column per recorded clinical field. Preserve all fields, patient identifiers, raw values and missing values. For GEO, parse field names and values from characteristics rows without collapsing repeated fields with different meanings; align each matrix file to its own sample accessions. Do not combine discordant records silently.\n3. Record age and gender availability for documentation. Do not bin age, encode all traits as binary, invent a within-disease classification, or fill missing clinical values. The downstream agent selects the single stratification trait.\n4. Save `clinical_features` to `out_clinical_data_file` with index=True. The setup `trait` is the disease label, not an instruction to create a trait column.\n[Output of a previous step]\n",
+      "metadata": {
+        "requires_domain_knowledge": true,
+        "no_history": true
+      }
+    },
+    {
+      "name": "Gene Data Extraction",
+      "instruction": "\n1. Extract the gene expression data from the matrix file previously defined, and read it into a DataFrame. The data \n   begins after the line containing \"!series_matrix_table_begin\".\n2. Print the first 20 row IDs (gene or probe identifiers) to verify the data structure.\n",
+      "metadata": {
+        "requires_domain_knowledge": false,
+        "no_history": false
+      }
+    },
+    {
+      "name": "Gene Identifier Review",
+      "instruction": "\nObserve the gene identifiers in the gene expression data given in a previous step. Based on your biomedical knowledge,\nare they human gene symbols, or are they some other identifiers that need to be mapped to gene symbols? Your answer \nshould be concluded by starting a new line and strictly following this format:\nrequires_gene_mapping = (True or False)\n\n[Output of a previous step]\n",
+      "metadata": {
+        "requires_domain_knowledge": true,
+        "no_history": true
+      }
+    },
+    {
+      "name": "Gene Annotation",
+      "instruction": "\n1. Extract gene annotation data from the SOFT file by filtering out lines with certain prefixes, e.g., '^', '!', '#', \n   and read it into a dataframe.\n2. Preview the gene annotation dataframe by displaying the column names and their first few values as a Python \n   dictionary. This will help identify which columns contain the gene identifiers and gene symbols for mapping.\n",
+      "metadata": {
+        "requires_domain_knowledge": false,
+        "no_history": false
+      }
+    },
+    {
+      "name": "Gene Identifier Mapping",
+      "instruction": "\n1. When analyzing a gene expression dataset, we need to map some identifiers of genes to actual gene symbols. Please \n   observe the gene identifiers in the gene expression data given in a previous step, and also the dictionary preview \n   of the gene annotation data given in another step. \n   Please decide which key in the gene annotation dictionary stores the same kind of gene identifiers as in the gene \n   expression data, and which key stores the gene symbols. \n2. Get a gene mapping dataframe by extracting the two columns from the gene annotation dataframe, corresponding to the \n   gene identifier and the gene symbol respectively. \n3. Convert probe-level measurements to gene expression data by applying the gene mapping, and name the resulting gene \n   expression dataframe as `gene_data`. We handle the many-to-many relation between probes and genes in this way: for \n   each probe that maps to multiple genes, we divide its expression value equally among those genes, then sum up all \n   probe values for each gene.\n",
+      "metadata": {
+        "requires_domain_knowledge": true,
+        "no_history": false
+      }
+    },
+    {
+      "name": "Expression Validation and Saving",
+      "instruction": "1. Normalise the expression gene symbols using the supplied tools; average duplicate standard symbols. Prepare `expression_samples` with samples in rows and gene symbols in columns.\n2. Check expression and clinical sample identifiers refer to the same submitted samples. Keep `clinical_features` separate, including identifiers, all original clinical fields and missing values. If there are no clinical fields, use a DataFrame indexed by the expression sample IDs.\n3. Do not filter samples on missing clinical traits and do not impute clinical data. Call `save_preprocessed_cohort(expression_samples, clinical_features, out_data_file, out_gene_data_file, out_clinical_data_file, json_path, trait, cohort, note=...)` to save outputs and apply expression-only missingness handling.\n4. Document the measured material, disease annotations, identifier mapping and expression processing. Do not stratify patients in this stage.\n",
+      "metadata": {
+        "requires_domain_knowledge": false,
+        "no_history": false
+      }
+    }
+  ]
+}

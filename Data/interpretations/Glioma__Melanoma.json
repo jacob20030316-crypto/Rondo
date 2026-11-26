@@ -1,0 +1,18 @@
+{
+ "pair_id": "Glioma||Melanoma",
+ "programme": "ATF5 sits upstream of CEBPA (ATF5 and CITED2 both list CEBPA as a target; CEBPA in turn targets PPARG and CEBPB), forming a small feed-forward loop that converges on the CEBP/PPARG differentiation-control node — the same circuit through which ATF5 is known to hold cells in an undifferentiated, survival-biased state by opposing CEBP-family-driven terminal differentiation.",
+ "carrying_factors": [
+  "ATF5",
+  "CEBPA",
+  "PPARG",
+  "CITED2"
+ ],
+ "role_in_a": "In melanoma, ATF5 is reported as a prognostic/therapeutic target, and a cell-penetrating dominant-negative peptide (Dpep) that disrupts ATF5 together with CEBPB and CEBPD sensitizes melanoma cells to NK-cell killing and to ABT-class agents — i.e. removing ATF5's block on CEBP-driven differentiation/apoptosis kills the tumor cells.",
+ "role_in_b": "In glioma/glioblastoma, ATF5 is the founding example of this mechanism: sustained ATF5 keeps glioma cells proliferative by opposing CEBP-family-driven astrocytic differentiation, and the review literature explicitly frames ATF5 as a cancer target for this reason (also shown in spontaneous canine glioma as a cross-species model).",
+ "shared_axis": "Both tumor types appear to depend on the same ATF5-over-CEBP checkpoint to stay undifferentiated: the identical Dpep strategy (targeting ATF5 plus CEBP-family partners) is being tested as therapy in each, which only makes sense if each disease is separately leaning on this same circuit. CITED2's targeting of CEBPA and CEBPA's own regulation of PPARG suggest the block is enforced at the CEBPA node in both tissues, even though the diseases arise in very different lineages (skin melanocyte vs. brain glial).",
+ "verdict": "supported",
+ "support_strength": "moderate",
+ "reasoning": "The module is nameable and directly evidenced for ATF5's role in each disease separately, including the same therapeutic peptide strategy being developed for both — that is more than coincidence. But CEBPA itself, the structural hub of the loop, has no paper placing it in either disease, and CITED2/PPARG support is generic or pan-cancer, so the connection between the two diseases rests on inference from the ATF5 literature rather than a jointly retrieved mechanism.",
+ "support": "PMID 28718401 (Targeting ATF5 in Cancer — review explicitly covering glioma and flagged as concerning both diseases in the record); PMID 28480569 (ATF5 expression/targeting in dog gliomas, establishing the differentiation-arrest mechanism in glioma); PMID 42180957 (ATF5 as prognostic marker/therapeutic target, melanoma-focused bioinformatics); PMID 42121927 and PMID 40358191 (Dpep peptide co-targeting ATF5, CEBPB and CEBPD to sensitize melanoma cells to NK-92MI/ABT-class killing — the same multi-target strategy used against ATF5 in glioma); PMID 33029111 (pan-cancer PPAR review touching both melanoma and glioma contexts, not mechanistic).",
+ "how_to_falsify": "Knock down ATF5 in a melanoma line and a glioblastoma line side by side and test whether CEBPA/CEBPB and PPARG target genes are de-repressed and differentiation markers rise in both; if ATF5 loss changes this axis in one tissue but not the other, the shared-mechanism claim fails. Alternatively, ChIP for ATF5 and CEBPA at the CEBPA/PPARG loci in each cell type to confirm the feed-forward wiring actually operates in both, rather than being an artifact of two separately inferred target lists."
+}

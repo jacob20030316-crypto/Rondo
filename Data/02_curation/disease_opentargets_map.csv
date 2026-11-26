@@ -1,0 +1,75 @@
+disease,ot_id,ot_name,how
+Acute_Myeloid_Leukemia,MONDO_0018874,acute myeloid leukemia,exact
+Adrenocortical_Cancer,MONDO_0006639,adrenal cortex carcinoma,variant
+Alzheimers_Disease,MONDO_0004975,Alzheimer disease,exact
+Amyotrophic_Lateral_Sclerosis,MONDO_0004976,amyotrophic lateral sclerosis,exact
+Ankylosing_Spondylitis,MONDO_0005306,ankylosing spondylitis,exact
+Anxiety_disorder,MONDO_0005618,anxiety disorder,exact
+Asthma,MONDO_0004979,asthma,exact
+Atherosclerosis,MONDO_0005311,atherosclerosis,exact
+Autism_spectrum_disorder_(ASD),HP_0000729,Autistic behavior,exact
+Autoinflammatory_Disorders,MONDO_0019751,autoinflammatory syndrome,manual
+Bipolar_disorder,MONDO_0004985,bipolar disorder,exact
+Bladder_Cancer,MONDO_0004986,urinary bladder carcinoma,variant
+Breast_Cancer,MONDO_0007254,breast cancer,exact
+COVID-19,MONDO_0100096,COVID-19,exact
+Cardiovascular_Disease,HP_0001626,Abnormality of the cardiovascular system,exact
+Cervical_Cancer,MONDO_0002974,cervical cancer,exact
+Chronic_kidney_disease,MONDO_0005300,chronic kidney disease,exact
+Chronic_obstructive_pulmonary_disease_(COPD),MONDO_0005002,chronic obstructive pulmonary disease,exact
+Colon_and_Rectal_Cancer,MONDO_0005575,colorectal cancer,manual
+Craniosynostosis,MONDO_0015469,craniosynostosis,exact
+Crohns_Disease,MONDO_0005011,Crohn disease,manual
+Cystic_Fibrosis,MONDO_0009061,cystic fibrosis,exact
+Duchenne_Muscular_Dystrophy,MONDO_0010679,Duchenne muscular dystrophy,exact
+Eczema,HP_0000964,Eczematoid dermatitis,exact
+Endometrioid_Cancer,MONDO_0005026,endometrioid adenocarcinoma,variant
+Endometriosis,MONDO_0005133,endometriosis,exact
+Esophageal_Cancer,MONDO_0007576,esophageal cancer,exact
+Fibromyalgia,MONDO_0005546,fibromyalgia,exact
+Glioblastoma,MONDO_0018177,glioblastoma,exact
+Head_and_Neck_Cancer,MONDO_0002038,head and neck carcinoma,exact
+Huntingtons_Disease,MONDO_0007739,Huntington disease,manual
+Hypertension,HP_0000822,Hypertension,exact
+Hypertrophic_Cardiomyopathy,MONDO_0005045,hypertrophic cardiomyopathy,exact
+Intellectual_Disability,HP_0001249,Intellectual disability,exact
+Irritable_bowel_syndrome_(IBS),MONDO_0005052,irritable bowel syndrome,exact
+Kidney_Chromophobe,MONDO_0017885,chromophobe renal cell carcinoma,exact
+Kidney_Clear_Cell_Carcinoma,MONDO_0005005,clear cell renal carcinoma,exact
+Kidney_Papillary_Cell_Carcinoma,MONDO_0017884,papillary renal cell carcinoma,manual
+Kidney_stones,MONDO_0008171,nephrolithiasis,exact
+Large_B-cell_Lymphoma,MONDO_0018905,diffuse large B-cell lymphoma,manual
+Liver_Cancer,HP_0002896,Neoplasm of the liver,exact
+Lower_Grade_Glioma,MONDO_0005499,brain glioma,manual
+Lung_Cancer,MONDO_0008903,lung cancer,exact
+Lupus_(Systemic_Lupus_Erythematosus),MONDO_0004670,lupus erythematosus,exact
+Melanoma,MONDO_0005105,melanoma,exact
+Mesothelioma,MONDO_0005065,mesothelioma,exact
+Metabolic_Rate,,,unmatched
+Multiple_sclerosis,MONDO_0005301,multiple sclerosis,exact
+Obesity,HP_0001513,Obesity,exact
+Obstructive_sleep_apnea,MONDO_0007147,obstructive sleep apnea syndrome,exact
+Ocular_Melanomas,MONDO_0006325,ocular melanoma,variant
+Osteoarthritis,MONDO_0005178,osteoarthritis,exact
+Ovarian_Cancer,MONDO_0008170,ovarian cancer,exact
+Pancreatic_Cancer,MONDO_0005192,exocrine pancreatic carcinoma,exact
+Parkinsons_Disease,MONDO_0005180,Parkinson disease,manual
+Pheochromocytoma_and_Paraganglioma,MONDO_0004974,adrenal gland pheochromocytoma,manual
+Post-Traumatic_Stress_Disorder,MONDO_0005146,post-traumatic stress disorder,exact
+Prostate_Cancer,MONDO_0005159,prostate carcinoma,exact
+Psoriasis,HP_0003765,Psoriasiform dermatitis,exact
+Psoriatic_Arthritis,MONDO_0011849,psoriatic arthritis,exact
+Rectal_Cancer,MONDO_0006519,rectal cancer,exact
+Retinoblastoma,MONDO_0008380,retinoblastoma,exact
+Rheumatoid_Arthritis,MONDO_0008383,rheumatoid arthritis,exact
+Sarcoma,MONDO_0005089,sarcoma,exact
+Sjögrens_Syndrome,MONDO_0010030,Sjogren syndrome,manual
+Stomach_Cancer,MONDO_0001056,gastric cancer,exact
+Stroke,HP_0001297,Stroke,exact
+Substance_Use_Disorder,,,unmatched
+Testicular_Cancer,MONDO_0003510,malignant testicular germ cell tumor,exact
+Thymoma,MONDO_0006456,thymoma,exact
+Thyroid_Cancer,MONDO_0002108,thyroid cancer,exact
+Uterine_Carcinosarcoma,MONDO_0006485,uterine carcinosarcoma,exact
+Endometrial_Cancer,MONDO_0000553,uterine corpus endometrial carcinoma,exact
+Glioma,MONDO_0005499,brain glioma,manual

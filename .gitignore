@@ -1,0 +1,59 @@
+# Data. The pipeline's inputs and intermediates are configured in
+# grn/paths.py and distributed separately; only what it reported is carried
+# here.
+/Data/*
+!/Data/README.md
+!/Data/interpretations/
+!/Data/reported_factors.csv
+!/Data/denovo_reported_factors.csv
+!/Data/denovo_shared_target_enrichment.csv
+!/Data/denovo_interpretations.jsonl
+!/Data/02_curation/
+/Data/02_curation/*
+!/Data/02_curation/disease_opentargets_map.csv
+!/Data/intermediate/
+../Data/
+*.npy
+*.npz
+!/Data/intermediate/permutation_draws.npz
+*.parquet
+*.feather
+
+# Agent products and their caches
+/preprocess/output/
+**/verdicts/
+**/packets/
+**/evidence/
+**/cache/
+failures.jsonl
+
+# Credentials. env.example is the template and is tracked; .env never is.
+.env
+.env.*
+!env.example
+
+# Checkpoints
+.done/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Logs and scratch
+*.log
+nohup.out
+nohup_*.out
+*.bak
+*.tmp
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+
+# figures are regenerated
+/paper_figure/output/

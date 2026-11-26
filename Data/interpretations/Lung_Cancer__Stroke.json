@@ -1,0 +1,17 @@
+{
+ "pair_id": "Lung_Cancer||Stroke",
+ "programme": "PPARG and PPARD, the two PPAR-family nuclear receptors in this list, drive a lipid-handling transcriptional programme (CD36, FABP4, LPL, OLR1 for lipid uptake; CPT1A, PDK4, ANGPTL4, PPARGC1A, PCK1 for fatty-acid oxidation), with CREBL2 feeding directly into the same switch by targeting both PPARG and CEBPA, the canonical PPARG/CEBPA adipogenic-macrophage differentiation pair.",
+ "carrying_factors": [
+  "PPARG",
+  "PPARD",
+  "CREBL2"
+ ],
+ "role_in_a": "In lung cancer, this PPARG/PPARD lipid programme operates in tumour cells and tumour-associated macrophages, where fatty-acid oxidation and lipid handling (via FABP4/CD36) modulate macrophage ER stress, ferroptosis sensitivity and metastatic behaviour of the tumour.",
+ "role_in_b": "In stroke, the same lipid-handling programme operates in plaque and vascular macrophages, where PPARG/PPARD-driven lipid uptake and efferocytosis capacity determine atherosclerotic plaque stability, the usual upstream driver of ischemic stroke.",
+ "shared_axis": "Both diseases recruit or reprogram myeloid cells in a vascularised tissue, and PPARG/PPARD are the receptors that set the lipid-handling phenotype of those macrophages; the same regulatory switch could plausibly be redeployed in lung tumour-associated macrophages and in plaque macrophages even without any direct causal link between the two diseases.",
+ "verdict": "supported",
+ "support_strength": "moderate",
+ "reasoning": "PPARG is independently and directly placed in both lung cancer and a stroke-relevant (atherosclerotic plaque) context by retrieved papers, and its target set is textbook lipid-metabolism/macrophage biology, so the module is real and nameable. But PPARD's disease relevance here rests only on Open Targets percentiles, not on any retrieved paper linking it to either disease, and CREBL2 has no disease association or paper about lung cancer or stroke at all, only about CEBPA/PPARG themselves in an unrelated cancer — so the cross-disease connection is my reasoning about macrophage lipid biology, not something stated in the retrieved record.",
+ "support": "PMID 41866994 — PPARG-dependent fatty acid oxidation inhibits lung cancer growth; PMID 42294275 — plant-derived EV-like particles suppress lung cancer, retrieved under PPARG; PMID 41317938 — PPARG-FABP4 axis drives macrophage ER stress promoting lung cancer; PMID 40356342 — defective macrophage efferocytosis (a PPARG-linked lipid-clearance process) promotes atherosclerotic plaque instability; PMID 41996726 — a herbal compound acting through PPARG-associated mechanisms improves post-stroke cognitive impairment.",
+ "how_to_falsify": "Profile macrophages from matched lung tumour tissue and carotid/cerebral atherosclerotic plaque (or a mouse model carrying both a lung tumour and an atherosclerotic lesion), treat with a PPARG/PPARD antagonist (e.g. GW9662 / GSK0660), and test whether the same target genes (CD36, FABP4, LPL, ANGPTL4, CPT1A) move in the same direction in both macrophage populations; divergent or absent responses in one tissue would undercut the claim that a single shared PPAR-driven programme is at work in both."
+}

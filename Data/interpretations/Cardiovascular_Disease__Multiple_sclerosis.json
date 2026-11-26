@@ -1,0 +1,16 @@
+{
+ "pair_id": "Cardiovascular_Disease||Multiple_sclerosis",
+ "programme": "ESRRA (ERRα) and GABPA (GA-binding protein alpha / NRF-2) form the core of the PGC-1α-dependent nuclear respiratory transcriptional circuit that drives mitochondrial biogenesis and oxidative-phosphorylation gene expression. ESRRA's own recovered target set includes PPARGC1A (its coactivator, PGC-1α) and NRIP1 (its canonical corepressor RIP140), which is internal, network-derived corroboration that this is the real ERRα autoregulatory loop and not a spurious pairing.",
+ "carrying_factors": [
+  "ESRRA",
+  "GABPA"
+ ],
+ "role_in_a": "In cardiovascular disease, ERRα-driven oxidative-phosphorylation gene expression underlies the metabolic flexibility of the myocardium; loss or suppression of this programme (a shift away from ERRα-dependent fatty-acid/OXPHOS gene transcription toward glycolysis) is a recognized feature of pressure-overload hypertrophy and progression to heart failure.",
+ "role_in_b": "In multiple sclerosis, chronic axonal and oligodendrocyte energy failure from impaired mitochondrial respiratory capacity ('virtual hypoxia') is a proposed driver of neurodegeneration in demyelinated tissue; an NRF-2/GABPA- and ERRα-controlled biogenesis programme is the transcriptional machinery expected to be under strain or compensatory activation in that setting.",
+ "shared_axis": "Both diseases converge on cell types with high, chronically stressed oxidative demand — cardiomyocytes under hemodynamic load and axons/oligodendrocytes stripped of myelin support — so the same ERRα/NRF-2 mitochondrial-biogenesis circuit could be engaged, in a compensatory or failing mode, in blood-derived and brain-derived networks independently, which is one way two networks built from different tissues could recover the same factor pair as concordant.",
+ "verdict": "unexpected",
+ "support_strength": "weak",
+ "reasoning": "ESRRA and GABPA are a genuine, well-defined molecular module (confirmed here by ESRRA regulating its own coactivator/corepressor), so this clears the bar for a nameable programme rather than an arbitrary list. But nothing in the retrieved record places either factor in cardiovascular disease or multiple sclerosis specifically — no Open Targets association for either in CVD, only modest-to-low MS percentiles (0.57 and 0.17), and the reader's notes confirm no paper addresses either factor in either disease. The disease connection therefore rests on general bioenergetics reasoning, not on anything retrieved, and heart and CNS are not an anatomically obvious pairing — hence unexpected rather than supported, and weak rather than moderate or strong.",
+ "support": "none found",
+ "how_to_falsify": "ChIP-seq or CUT&RUN for ESRRA and GABPA occupancy at core OXPHOS/mitochondrial-biogenesis promoters (e.g. cytochrome c, ATP synthase subunits, PPARGC1A itself) in failing-heart cardiomyocytes versus MS lesion axons/oligodendrocytes, paired with expression of the same target set relative to matched controls. If occupancy and target-gene direction are not concordantly altered (e.g. suppressed) in both tissue types relative to their own disease-free controls, the shared-axis account is wrong."
+}

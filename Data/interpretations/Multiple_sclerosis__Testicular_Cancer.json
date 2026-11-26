@@ -1,0 +1,16 @@
+{
+ "pair_id": "Multiple_sclerosis||Testicular_Cancer",
+ "programme": "PAX7 and HEYL sit in the Notch effector network that governs stem/progenitor quiescence versus differentiation: PAX7 targets NOTCH1 and NOTCH3 directly, and HEYL's own targets are the paralogous Notch effectors HES1, HEY1 and HEY2 — the canonical Notch-Hey/Hes transcriptional module that keeps a resident stem-cell pool (muscle satellite cells, germline stem cells) in a controlled quiescent state.",
+ "carrying_factors": [
+  "PAX7",
+  "HEYL"
+ ],
+ "role_in_a": "In skeletal muscle, the Notch-Hey axis maintains PAX7+ satellite cells in quiescence and governs their activation into myogenic differentiation; a retrieved study reports fiber-type-specific decline of this satellite cell pool in multiple sclerosis patients, consistent with disruption of that control.",
+ "role_in_b": "In the testis, the same Notch-Hey module is understood (outside this record) to govern quiescence-to-differentiation decisions in spermatogonial and primordial germ cells, and testicular germ cell tumors are thought to originate from germ cells arrested in such a stem/progenitor-like state.",
+ "shared_axis": "Two anatomically unrelated stem-cell niches — muscle satellite cells and testicular germ cells — could both be read out through the same Notch-Hey/Pax7 quiescence module, so MS and testicular cancer would converge on this axis through parallel, tissue-specific disruption of their own resident stem-cell compartment rather than a shared cause.",
+ "verdict": "unexpected",
+ "support_strength": "weak",
+ "reasoning": "The module itself is a real, nameable piece of biology (Notch effector paralogs as HEYL's targets, NOTCH1/3 as PAX7 targets), so this is not incoherent, but nothing in the retrieved record connects testicular cancer to it and the brain-testis pairing is not anatomically obvious. Support is weak because only PAX7 is placed in either disease by an actual paper (skeletal muscle, not CNS), HEYL has no retrieved evidence in either disease, and testicular cancer has zero retrieved evidence for any of the 12 factors.",
+ "support": "PMID 27303309 — reports fiber-type-specific decline of PAX7+ myogenic satellite cells in multiple sclerosis patients; this is the only retrieved evidence placing either carrying factor in either disease.",
+ "how_to_falsify": "Assay Notch target expression (HES1, HEY1, HEY2) and PAX7+ satellite cell frequency in muscle biopsies from MS patients versus matched controls, and separately assay HEYL/PAX7 and Notch target expression in spermatogonial stem cells or intratubular germ cell neoplasia versus normal testis. If MS muscle shows satellite cell decline without accompanying Notch/Hey dysregulation, or if testicular tumor precursors show no altered HEYL/Notch signature relative to normal germ cells, the proposed shared axis fails."
+}

@@ -1,0 +1,664 @@
+group,disease,trait,level,tissue
+Acute_Myeloid_Leukemia/age/over_60,Acute_Myeloid_Leukemia,age,over 60,bone_marrow
+Acute_Myeloid_Leukemia/age_2/40_to_60,Acute_Myeloid_Leukemia,age,40 to 60,bone_marrow
+Acute_Myeloid_Leukemia/age_2/over_60,Acute_Myeloid_Leukemia,age,over 60,bone_marrow
+Acute_Myeloid_Leukemia/age_2/under_40,Acute_Myeloid_Leukemia,age,under 40,bone_marrow
+Acute_Myeloid_Leukemia/cytogenetic_risk/favorable,Acute_Myeloid_Leukemia,cytogenetic risk,Favorable,bone_marrow
+Acute_Myeloid_Leukemia/cytogenetic_risk/intermediate_normal,Acute_Myeloid_Leukemia,cytogenetic risk,Intermediate/Normal,bone_marrow
+Acute_Myeloid_Leukemia/cytogenetic_risk/poor,Acute_Myeloid_Leukemia,cytogenetic risk,Poor,bone_marrow
+Acute_Myeloid_Leukemia/sex/code_0,Acute_Myeloid_Leukemia,sex,code 0,bone_marrow
+Acute_Myeloid_Leukemia/sex/code_1,Acute_Myeloid_Leukemia,sex,code 1,bone_marrow
+Adrenocortical_Cancer/age/40_to_60,Adrenocortical_Cancer,age,40 to 60,adrenal
+Adrenocortical_Cancer/sex/code_0,Adrenocortical_Cancer,sex,code 0,adrenal
+Adrenocortical_Cancer/sex/code_1,Adrenocortical_Cancer,sex,code 1,adrenal
+Alzheimers_Disease/age/over_60,Alzheimers_Disease,age,over 60,brain
+Alzheimers_Disease/age_2/over_60,Alzheimers_Disease,age,over 60,brain
+Alzheimers_Disease/age_3/over_60,Alzheimers_Disease,age,over 60,brain
+Alzheimers_Disease/age_at_death/high,Alzheimers_Disease,age at death,high,brain
+Alzheimers_Disease/age_at_death/low,Alzheimers_Disease,age at death,low,brain
+Alzheimers_Disease/sex/code_0,Alzheimers_Disease,sex,code 0,brain
+Alzheimers_Disease/sex_2/code_0,Alzheimers_Disease,sex,code 0,brain
+Alzheimers_Disease/sex_2/code_1,Alzheimers_Disease,sex,code 1,brain
+Ankylosing_Spondylitis/age/40_to_60,Ankylosing_Spondylitis,age,40 to 60,blood
+Anxiety_disorder/sex/code_0,Anxiety_disorder,sex,code 0,blood
+Asthma/age/40_to_60,Asthma,age,40 to 60,blood
+Asthma/age_2/40_to_60,Asthma,age,40 to 60,nose
+Asthma/sex/code_0,Asthma,sex,code 0,blood
+Asthma/sex/code_1,Asthma,sex,code 1,blood
+Atherosclerosis/sex/code_1,Atherosclerosis,sex,code 1,vessel
+Autism_spectrum_disorder_(ASD)/sex/code_1,Autism_spectrum_disorder_(ASD),sex,code 1,blood
+Bipolar_disorder/age/40_to_60,Bipolar_disorder,age,40 to 60,blood
+Bipolar_disorder/age/under_40,Bipolar_disorder,age,under 40,blood
+Bipolar_disorder/age_2/40_to_60,Bipolar_disorder,age,40 to 60,brain
+Bipolar_disorder/sex/code_0,Bipolar_disorder,sex,code 0,blood
+Bipolar_disorder/sex/code_1,Bipolar_disorder,sex,code 1,blood
+Bladder_Cancer/age/40_to_60,Bladder_Cancer,age,40 to 60,bladder
+Bladder_Cancer/age/over_60,Bladder_Cancer,age,over 60,bladder
+Bladder_Cancer/diagnosis_code/c67_2,Bladder_Cancer,diagnosis code,C67.2,bladder
+Bladder_Cancer/diagnosis_code/c67_4,Bladder_Cancer,diagnosis code,C67.4,bladder
+Bladder_Cancer/diagnosis_code/c67_9,Bladder_Cancer,diagnosis code,C67.9,bladder
+Bladder_Cancer/lymphovascular_invasion/no,Bladder_Cancer,lymphovascular invasion,NO,bladder
+Bladder_Cancer/lymphovascular_invasion/yes,Bladder_Cancer,lymphovascular invasion,YES,bladder
+Bladder_Cancer/morphology_code/8120_3,Bladder_Cancer,morphology code,8120/3,bladder
+Bladder_Cancer/morphology_code/8130_3,Bladder_Cancer,morphology code,8130/3,bladder
+Bladder_Cancer/pathologic_nodal_stage/n0,Bladder_Cancer,pathologic nodal stage,N0,bladder
+Bladder_Cancer/pathologic_nodal_stage/n1,Bladder_Cancer,pathologic nodal stage,N1,bladder
+Bladder_Cancer/pathologic_nodal_stage/n2,Bladder_Cancer,pathologic nodal stage,N2,bladder
+Bladder_Cancer/pathologic_nodal_stage/nx,Bladder_Cancer,pathologic nodal stage,NX,bladder
+Bladder_Cancer/pathologic_stage/stage_ii,Bladder_Cancer,pathologic stage,Stage II,bladder
+Bladder_Cancer/pathologic_stage/stage_iii,Bladder_Cancer,pathologic stage,Stage III,bladder
+Bladder_Cancer/pathologic_stage/stage_iv,Bladder_Cancer,pathologic stage,Stage IV,bladder
+Bladder_Cancer/sex/code_0,Bladder_Cancer,sex,code 0,bladder
+Bladder_Cancer/sex/code_1,Bladder_Cancer,sex,code 1,bladder
+Bladder_Cancer/smoking_history/1,Bladder_Cancer,smoking history,1,bladder
+Bladder_Cancer/smoking_history/2,Bladder_Cancer,smoking history,2,bladder
+Bladder_Cancer/smoking_history/3,Bladder_Cancer,smoking history,3,bladder
+Bladder_Cancer/smoking_history/4,Bladder_Cancer,smoking history,4,bladder
+Bladder_Cancer/topography_code/c67_2,Bladder_Cancer,topography code,C67.2,bladder
+Bladder_Cancer/topography_code/c67_4,Bladder_Cancer,topography code,C67.4,bladder
+Bladder_Cancer/topography_code/c67_9,Bladder_Cancer,topography code,C67.9,bladder
+Breast_Cancer/age/40_to_60,Breast_Cancer,age,40 to 60,adipose
+Breast_Cancer/age/over_60,Breast_Cancer,age,over 60,adipose
+Breast_Cancer/age_2/40_to_60,Breast_Cancer,age,40 to 60,breast
+Breast_Cancer/age_2/over_60,Breast_Cancer,age,over 60,breast
+Breast_Cancer/age_2/under_40,Breast_Cancer,age,under 40,breast
+Breast_Cancer/er_status/negative,Breast_Cancer,ER status,Negative,breast
+Breast_Cancer/er_status/positive,Breast_Cancer,ER status,Positive,breast
+Breast_Cancer/er_status_subtype_annotation/negative,Breast_Cancer,ER status (subtype annotation),Negative,breast
+Breast_Cancer/er_status_subtype_annotation/positive,Breast_Cancer,ER status (subtype annotation),Positive,breast
+Breast_Cancer/her2_immunohistochemistry_score/0,Breast_Cancer,HER2 immunohistochemistry score,0,breast
+Breast_Cancer/her2_immunohistochemistry_score/1plus,Breast_Cancer,HER2 immunohistochemistry score,1+,breast
+Breast_Cancer/her2_immunohistochemistry_score/2plus,Breast_Cancer,HER2 immunohistochemistry score,2+,breast
+Breast_Cancer/her2_immunohistochemistry_score/3plus,Breast_Cancer,HER2 immunohistochemistry score,3+,breast
+Breast_Cancer/her2_immunohistochemistry_status/equivocal,Breast_Cancer,HER2 immunohistochemistry status,Equivocal,breast
+Breast_Cancer/her2_immunohistochemistry_status/negative,Breast_Cancer,HER2 immunohistochemistry status,Negative,breast
+Breast_Cancer/her2_immunohistochemistry_status/positive,Breast_Cancer,HER2 immunohistochemistry status,Positive,breast
+Breast_Cancer/her2_in_situ_hybridisation/negative,Breast_Cancer,HER2 in situ hybridisation,Negative,breast
+Breast_Cancer/her2_in_situ_hybridisation/positive,Breast_Cancer,HER2 in situ hybridisation,Positive,breast
+Breast_Cancer/her2_status_subtype_annotation/negative,Breast_Cancer,HER2 status (subtype annotation),Negative,breast
+Breast_Cancer/her2_status_subtype_annotation/positive,Breast_Cancer,HER2 status (subtype annotation),Positive,breast
+Breast_Cancer/histological_type/infiltrating_ductal_carcinoma,Breast_Cancer,histological type,Infiltrating Ductal Carcinoma,breast
+Breast_Cancer/histological_type/infiltrating_lobular_carcinoma,Breast_Cancer,histological type,Infiltrating Lobular Carcinoma,breast
+Breast_Cancer/histological_type/other_specify,Breast_Cancer,histological type,"Other, specify",breast
+Breast_Cancer/lymph_node_positivity/neg,Breast_Cancer,lymph node positivity,neg,adipose
+Breast_Cancer/lymph_node_positivity/pos,Breast_Cancer,lymph node positivity,pos,adipose
+Breast_Cancer/menopausal_status/indeterminate_neither_pre_or_postmenopausal,Breast_Cancer,menopausal status,Indeterminate (neither Pre or Postmenopausal),breast
+Breast_Cancer/menopausal_status/peri_6_12_months_since_last_menstrual_period,Breast_Cancer,menopausal status,Peri (6-12 months since last menstrual period),breast
+Breast_Cancer/menopausal_status/post_prior_bilateral_ovariectomy_or_12_mo_since_lmp_with_no_prior_hysterectomy,Breast_Cancer,menopausal status,Post (prior bilateral ovariectomy OR >12 mo since LMP with no prior hysterectomy),breast
+Breast_Cancer/menopausal_status/pre_lt6_months_since_lmp_and_no_prior_bilateral_ovariectomy_and_not_on_estrogen_replacement,Breast_Cancer,menopausal status,Pre (<6 months since LMP AND no prior bilateral ovariectomy AND not on estrogen replacement),breast
+Breast_Cancer/pr_positivity/neg,Breast_Cancer,PR positivity,neg,adipose
+Breast_Cancer/pr_positivity/pos,Breast_Cancer,PR positivity,pos,adipose
+Breast_Cancer/pr_status/negative,Breast_Cancer,PR status,Negative,breast
+Breast_Cancer/pr_status/positive,Breast_Cancer,PR status,Positive,breast
+Breast_Cancer/pr_status_subtype_annotation/negative,Breast_Cancer,PR status (subtype annotation),Negative,breast
+Breast_Cancer/pr_status_subtype_annotation/positive,Breast_Cancer,PR status (subtype annotation),Positive,breast
+Breast_Cancer/resection_margin/close,Breast_Cancer,resection margin,Close,breast
+Breast_Cancer/resection_margin/negative,Breast_Cancer,resection margin,Negative,breast
+Breast_Cancer/resection_margin/positive,Breast_Cancer,resection margin,Positive,breast
+Breast_Cancer/sex/code_0,Breast_Cancer,sex,code 0,breast
+COVID-19/disease_severity/covid19,COVID-19,disease severity,Covid19,blood
+COVID-19/disease_severity/covid19_sdra,COVID-19,disease severity,Covid19_SDRA,blood
+COVID-19/disease_severity_2/covid19,COVID-19,disease severity,Covid19,blood
+COVID-19/disease_severity_2/covid19_sdra,COVID-19,disease severity,Covid19_SDRA,blood
+Cardiovascular_Disease/age/40_to_60,Cardiovascular_Disease,age,40 to 60,blood
+Cardiovascular_Disease/age/over_60,Cardiovascular_Disease,age,over 60,blood
+Cardiovascular_Disease/age_2/40_to_60,Cardiovascular_Disease,age,40 to 60,blood
+Cardiovascular_Disease/cardiomyopathy_type/ischemic,Cardiovascular_Disease,cardiomyopathy type,ischemic,blood
+Cardiovascular_Disease/cardiomyopathy_type/non_ischemic,Cardiovascular_Disease,cardiomyopathy type,non ischemic,blood
+Cardiovascular_Disease/sex/code_1,Cardiovascular_Disease,sex,code 1,blood
+Cardiovascular_Disease/sex_2/code_0,Cardiovascular_Disease,sex,code 0,blood
+Cardiovascular_Disease/sex_2/code_1,Cardiovascular_Disease,sex,code 1,blood
+Cervical_Cancer/age/40_to_60,Cervical_Cancer,age,40 to 60,cervix
+Cervical_Cancer/age/over_60,Cervical_Cancer,age,over 60,cervix
+Cervical_Cancer/age/under_40,Cervical_Cancer,age,under 40,cervix
+Cervical_Cancer/histologic_grade/g2,Cervical_Cancer,histologic grade,G2,cervix
+Cervical_Cancer/histologic_grade/g3,Cervical_Cancer,histologic grade,G3,cervix
+Cervical_Cancer/menopausal_status/post_prior_bilateral_ovariectomy_or_12_mo_since_lmp_with_no_prior_hysterectomy,Cervical_Cancer,menopausal status,Post (prior bilateral ovariectomy OR >12 mo since LMP with no prior hysterectomy),cervix
+Cervical_Cancer/menopausal_status/pre_lt6_months_since_lmp_and_no_prior_bilateral_ovariectomy_and_not_on_estrogen_replacement,Cervical_Cancer,menopausal status,Pre (<6 months since LMP AND no prior bilateral ovariectomy AND not on estrogen replacement),cervix
+Cervical_Cancer/pathologic_nodal_stage/n0,Cervical_Cancer,pathologic nodal stage,N0,cervix
+Cervical_Cancer/pathologic_nodal_stage/n1,Cervical_Cancer,pathologic nodal stage,N1,cervix
+Cervical_Cancer/pathologic_nodal_stage/nx,Cervical_Cancer,pathologic nodal stage,NX,cervix
+Cervical_Cancer/smoking_history/1,Cervical_Cancer,smoking history,1,cervix
+Cervical_Cancer/smoking_history/2,Cervical_Cancer,smoking history,2,cervix
+Cervical_Cancer/smoking_history/4,Cervical_Cancer,smoking history,4,cervix
+Chronic_obstructive_pulmonary_disease_(COPD)/age/over_60,Chronic_obstructive_pulmonary_disease_(COPD),age,over 60,lung
+Chronic_obstructive_pulmonary_disease_(COPD)/gold_stage_baseline/ii,Chronic_obstructive_pulmonary_disease_(COPD),GOLD stage (baseline),II,lung
+Chronic_obstructive_pulmonary_disease_(COPD)/gold_stage_baseline/o,Chronic_obstructive_pulmonary_disease_(COPD),GOLD stage (baseline),O,lung
+Chronic_obstructive_pulmonary_disease_(COPD)/gold_stage_follow_up/ii,Chronic_obstructive_pulmonary_disease_(COPD),GOLD stage (follow-up),II,lung
+Chronic_obstructive_pulmonary_disease_(COPD)/gold_stage_follow_up/o,Chronic_obstructive_pulmonary_disease_(COPD),GOLD stage (follow-up),O,lung
+Chronic_obstructive_pulmonary_disease_(COPD)/sex/code_0,Chronic_obstructive_pulmonary_disease_(COPD),sex,code 0,lung
+Chronic_obstructive_pulmonary_disease_(COPD)/sex/code_1,Chronic_obstructive_pulmonary_disease_(COPD),sex,code 1,lung
+Chronic_obstructive_pulmonary_disease_(COPD)/sputum_phenotype_baseline/no_dry,Chronic_obstructive_pulmonary_disease_(COPD),sputum phenotype (baseline),No_Dry,lung
+Chronic_obstructive_pulmonary_disease_(COPD)/sputum_phenotype_baseline/productive,Chronic_obstructive_pulmonary_disease_(COPD),sputum phenotype (baseline),Productive,lung
+Chronic_obstructive_pulmonary_disease_(COPD)/sputum_phenotype_baseline/severe,Chronic_obstructive_pulmonary_disease_(COPD),sputum phenotype (baseline),Severe,lung
+Chronic_obstructive_pulmonary_disease_(COPD)/sputum_phenotype_follow_up/no_dry,Chronic_obstructive_pulmonary_disease_(COPD),sputum phenotype (follow-up),No_Dry,lung
+Chronic_obstructive_pulmonary_disease_(COPD)/sputum_phenotype_follow_up/productive,Chronic_obstructive_pulmonary_disease_(COPD),sputum phenotype (follow-up),Productive,lung
+Chronic_obstructive_pulmonary_disease_(COPD)/sputum_phenotype_follow_up/severe,Chronic_obstructive_pulmonary_disease_(COPD),sputum phenotype (follow-up),Severe,lung
+Colon_and_Rectal_Cancer/age/40_to_60,Colon_and_Rectal_Cancer,age,40 to 60,colorectal
+Colon_and_Rectal_Cancer/age/over_60,Colon_and_Rectal_Cancer,age,over 60,colorectal
+Colon_and_Rectal_Cancer/age_2/40_to_60,Colon_and_Rectal_Cancer,age,40 to 60,colorectal
+Colon_and_Rectal_Cancer/histological_type/colon_adenocarcinoma,Colon_and_Rectal_Cancer,histological type,Colon Adenocarcinoma,colorectal
+Colon_and_Rectal_Cancer/histological_type/colon_mucinous_adenocarcinoma,Colon_and_Rectal_Cancer,histological type,Colon Mucinous Adenocarcinoma,colorectal
+Colon_and_Rectal_Cancer/histological_type/rectal_adenocarcinoma,Colon_and_Rectal_Cancer,histological type,Rectal Adenocarcinoma,colorectal
+Colon_and_Rectal_Cancer/morphology_code/8140_3,Colon_and_Rectal_Cancer,morphology code,8140/3,colorectal
+Colon_and_Rectal_Cancer/morphology_code/8480_3,Colon_and_Rectal_Cancer,morphology code,8480/3,colorectal
+Colon_and_Rectal_Cancer/pathologic_tumour_extent/t2,Colon_and_Rectal_Cancer,pathologic tumour extent,T2,colorectal
+Colon_and_Rectal_Cancer/pathologic_tumour_extent/t3,Colon_and_Rectal_Cancer,pathologic tumour extent,T3,colorectal
+Colon_and_Rectal_Cancer/perineural_invasion/no,Colon_and_Rectal_Cancer,perineural invasion,NO,colorectal
+Colon_and_Rectal_Cancer/perineural_invasion/yes,Colon_and_Rectal_Cancer,perineural invasion,YES,colorectal
+Colon_and_Rectal_Cancer/primary_site/colon,Colon_and_Rectal_Cancer,primary site,Colon,colorectal
+Colon_and_Rectal_Cancer/primary_site/rectum,Colon_and_Rectal_Cancer,primary site,Rectum,colorectal
+Colon_and_Rectal_Cancer/sex/code_1,Colon_and_Rectal_Cancer,sex,code 1,colorectal
+Colon_and_Rectal_Cancer/sex_2/code_0,Colon_and_Rectal_Cancer,sex,code 0,colorectal
+Colon_and_Rectal_Cancer/sex_2/code_1,Colon_and_Rectal_Cancer,sex,code 1,colorectal
+Colon_and_Rectal_Cancer/tumour_site/colon,Colon_and_Rectal_Cancer,tumour site,Colon,colorectal
+Colon_and_Rectal_Cancer/tumour_site/rectum,Colon_and_Rectal_Cancer,tumour site,Rectum,colorectal
+Craniosynostosis/age/under_40,Craniosynostosis,age,under 40,bone
+Craniosynostosis/sex/code_0,Craniosynostosis,sex,code 0,bone
+Craniosynostosis/sex/code_1,Craniosynostosis,sex,code 1,bone
+Craniosynostosis/synostosis_type/metopic_synostosis,Craniosynostosis,synostosis type,Metopic Synostosis,bone
+Craniosynostosis/synostosis_type/sagittal_synostosis,Craniosynostosis,synostosis type,Sagittal Synostosis,bone
+Crohns_Disease/inflamed_area/colon_only,Crohns_Disease,inflamed area,Colon only,colorectal
+Crohns_Disease/inflamed_area/ileum_and_colon,Crohns_Disease,inflamed area,Ileum and colon,colorectal
+Cystic_Fibrosis/age/under_40,Cystic_Fibrosis,age,under 40,blood
+Eczema/sex/code_0,Eczema,sex,code 0,skin
+Endometrial_Cancer/age/40_to_60,Endometrial_Cancer,age,40 to 60,uterus_endometrium
+Endometrial_Cancer/age/over_60,Endometrial_Cancer,age,over 60,uterus_endometrium
+Endometrial_Cancer/histological_type/endometrioid_endometrial_adenocarcinoma,Endometrial_Cancer,histological type,Endometrioid endometrial adenocarcinoma,uterus_endometrium
+Endometrial_Cancer/histological_type/serous_endometrial_adenocarcinoma,Endometrial_Cancer,histological type,Serous endometrial adenocarcinoma,uterus_endometrium
+Endometrial_Cancer/morphology_code/8380_3,Endometrial_Cancer,morphology code,8380/3,uterus_endometrium
+Endometrial_Cancer/morphology_code/8441_3,Endometrial_Cancer,morphology code,8441/3,uterus_endometrium
+Endometrioid_Cancer/age/40_to_60,Endometrioid_Cancer,age,40 to 60,uterus_endometrium
+Endometrioid_Cancer/age/over_60,Endometrioid_Cancer,age,over 60,uterus_endometrium
+Endometrioid_Cancer/high_grade/no,Endometrioid_Cancer,high grade,No,uterus_endometrium
+Endometrioid_Cancer/high_grade/yes,Endometrioid_Cancer,high grade,Yes,uterus_endometrium
+Endometrioid_Cancer/histological_type/endometrioid_endometrial_adenocarcinoma,Endometrioid_Cancer,histological type,Endometrioid endometrial adenocarcinoma,uterus_endometrium
+Endometrioid_Cancer/histological_type/serous_endometrial_adenocarcinoma,Endometrioid_Cancer,histological type,Serous endometrial adenocarcinoma,uterus_endometrium
+Endometrioid_Cancer/metastasis_at_diagnosis/no,Endometrioid_Cancer,metastasis at diagnosis,No,uterus_endometrium
+Endometrioid_Cancer/metastasis_at_diagnosis/yes,Endometrioid_Cancer,metastasis at diagnosis,Yes,uterus_endometrium
+Endometrioid_Cancer/morphology_code/8380_3,Endometrioid_Cancer,morphology code,8380/3,uterus_endometrium
+Endometrioid_Cancer/morphology_code/8441_3,Endometrioid_Cancer,morphology code,8441/3,uterus_endometrium
+Endometrioid_Cancer/myometrial_invasion/no,Endometrioid_Cancer,myometrial invasion,No,uterus_endometrium
+Endometrioid_Cancer/myometrial_invasion/yes,Endometrioid_Cancer,myometrial invasion,Yes,uterus_endometrium
+Esophageal_Cancer/age/40_to_60,Esophageal_Cancer,age,40 to 60,esophagus
+Esophageal_Cancer/age/over_60,Esophageal_Cancer,age,over 60,esophagus
+Esophageal_Cancer/diagnosis_code/c15_4,Esophageal_Cancer,diagnosis code,C15.4,esophagus
+Esophageal_Cancer/diagnosis_code/c15_5,Esophageal_Cancer,diagnosis code,C15.5,esophagus
+Esophageal_Cancer/histologic_grade/g2,Esophageal_Cancer,histologic grade,G2,esophagus
+Esophageal_Cancer/histologic_grade/g3,Esophageal_Cancer,histologic grade,G3,esophagus
+Esophageal_Cancer/histologic_grade/gx,Esophageal_Cancer,histologic grade,GX,esophagus
+Esophageal_Cancer/histological_type/esophagus_adenocarcinoma_nos,Esophageal_Cancer,histological type,"Esophagus Adenocarcinoma, NOS",esophagus
+Esophageal_Cancer/histological_type/esophagus_squamous_cell_carcinoma,Esophageal_Cancer,histological type,Esophagus Squamous Cell Carcinoma,esophagus
+Esophageal_Cancer/morphology_code/8070_3,Esophageal_Cancer,morphology code,8070/3,esophagus
+Esophageal_Cancer/morphology_code/8140_3,Esophageal_Cancer,morphology code,8140/3,esophagus
+Esophageal_Cancer/pathologic_nodal_stage/n0,Esophageal_Cancer,pathologic nodal stage,N0,esophagus
+Esophageal_Cancer/pathologic_nodal_stage/n1,Esophageal_Cancer,pathologic nodal stage,N1,esophagus
+Esophageal_Cancer/pathologic_tumour_extent/t1,Esophageal_Cancer,pathologic tumour extent,T1,esophagus
+Esophageal_Cancer/pathologic_tumour_extent/t2,Esophageal_Cancer,pathologic tumour extent,T2,esophagus
+Esophageal_Cancer/pathologic_tumour_extent/t3,Esophageal_Cancer,pathologic tumour extent,T3,esophagus
+Esophageal_Cancer/sex/code_1,Esophageal_Cancer,sex,code 1,esophagus
+Esophageal_Cancer/smoking_history/1,Esophageal_Cancer,smoking history,1,esophagus
+Esophageal_Cancer/smoking_history/2,Esophageal_Cancer,smoking history,2,esophagus
+Esophageal_Cancer/smoking_history/3,Esophageal_Cancer,smoking history,3,esophagus
+Esophageal_Cancer/smoking_history/4,Esophageal_Cancer,smoking history,4,esophagus
+Esophageal_Cancer/topography_code/c15_4,Esophageal_Cancer,topography code,C15.4,esophagus
+Esophageal_Cancer/topography_code/c15_5,Esophageal_Cancer,topography code,C15.5,esophagus
+Fibromyalgia/irritable_bowel_syndrome/no,Fibromyalgia,irritable bowel syndrome,No,blood
+Fibromyalgia/irritable_bowel_syndrome/yes,Fibromyalgia,irritable bowel syndrome,Yes,blood
+Fibromyalgia/migraine/no,Fibromyalgia,migraine,No,blood
+Fibromyalgia/migraine/yes,Fibromyalgia,migraine,Yes,blood
+Glioblastoma/age/40_to_60,Glioblastoma,age,40 to 60,brain
+Glioblastoma/age/over_60,Glioblastoma,age,over 60,brain
+Glioblastoma/age_2/40_to_60,Glioblastoma,age,40 to 60,brain
+Glioblastoma/age_2/over_60,Glioblastoma,age,over 60,brain
+Glioblastoma/age_2/under_40,Glioblastoma,age,under 40,brain
+Glioblastoma/sex/code_1,Glioblastoma,sex,code 1,brain
+Glioblastoma/sex_2/code_0,Glioblastoma,sex,code 0,brain
+Glioblastoma/sex_2/code_1,Glioblastoma,sex,code 1,brain
+Glioma/age/40_to_60,Glioma,age,40 to 60,brain
+Glioma/age/over_60,Glioma,age,over 60,brain
+Glioma/age/under_40,Glioma,age,under 40,brain
+Glioma/diagnosis_code/c71_0,Glioma,diagnosis code,C71.0,brain
+Glioma/diagnosis_code/c71_9,Glioma,diagnosis code,C71.9,brain
+Glioma/histologic_grade/g2,Glioma,histologic grade,G2,brain
+Glioma/histologic_grade/g3,Glioma,histologic grade,G3,brain
+Glioma/histological_type/astrocytoma,Glioma,histological type,Astrocytoma,brain
+Glioma/histological_type/oligoastrocytoma,Glioma,histological type,Oligoastrocytoma,brain
+Glioma/histological_type/oligodendroglioma,Glioma,histological type,Oligodendroglioma,brain
+Glioma/histological_type/untreated_primary_de_novo_gbm,Glioma,histological type,Untreated primary (de novo) GBM,brain
+Glioma/morphology_code/9382_3,Glioma,morphology code,9382/3,brain
+Glioma/morphology_code/9400_3,Glioma,morphology code,9400/3,brain
+Glioma/morphology_code/9401_3,Glioma,morphology code,9401/3,brain
+Glioma/morphology_code/9440_3,Glioma,morphology code,9440/3,brain
+Glioma/morphology_code/9450_3,Glioma,morphology code,9450/3,brain
+Glioma/morphology_code/9451_3,Glioma,morphology code,9451/3,brain
+Glioma/sex/code_0,Glioma,sex,code 0,brain
+Glioma/sex/code_1,Glioma,sex,code 1,brain
+Glioma/topography_code/c71_0,Glioma,topography code,C71.0,brain
+Glioma/topography_code/c71_9,Glioma,topography code,C71.9,brain
+Glioma/tumour_site/brain,Glioma,tumour site,Brain,brain
+Glioma/tumour_site/central_nervous_system,Glioma,tumour site,Central nervous system,brain
+Head_and_Neck_Cancer/age/40_to_60,Head_and_Neck_Cancer,age,40 to 60,head_neck
+Head_and_Neck_Cancer/age/over_60,Head_and_Neck_Cancer,age,over 60,head_neck
+Head_and_Neck_Cancer/clinical_nodal_stage/n0,Head_and_Neck_Cancer,clinical nodal stage,N0,head_neck
+Head_and_Neck_Cancer/clinical_nodal_stage/n1,Head_and_Neck_Cancer,clinical nodal stage,N1,head_neck
+Head_and_Neck_Cancer/clinical_nodal_stage/n2b,Head_and_Neck_Cancer,clinical nodal stage,N2b,head_neck
+Head_and_Neck_Cancer/clinical_nodal_stage/n2c,Head_and_Neck_Cancer,clinical nodal stage,N2c,head_neck
+Head_and_Neck_Cancer/clinical_stage/stage_ii,Head_and_Neck_Cancer,clinical stage,Stage II,head_neck
+Head_and_Neck_Cancer/clinical_stage/stage_iii,Head_and_Neck_Cancer,clinical stage,Stage III,head_neck
+Head_and_Neck_Cancer/clinical_stage/stage_iva,Head_and_Neck_Cancer,clinical stage,Stage IVA,head_neck
+Head_and_Neck_Cancer/clinical_tumour_extent/t1,Head_and_Neck_Cancer,clinical tumour extent,T1,head_neck
+Head_and_Neck_Cancer/clinical_tumour_extent/t2,Head_and_Neck_Cancer,clinical tumour extent,T2,head_neck
+Head_and_Neck_Cancer/clinical_tumour_extent/t3,Head_and_Neck_Cancer,clinical tumour extent,T3,head_neck
+Head_and_Neck_Cancer/clinical_tumour_extent/t4a,Head_and_Neck_Cancer,clinical tumour extent,T4a,head_neck
+Head_and_Neck_Cancer/histologic_grade/g1,Head_and_Neck_Cancer,histologic grade,G1,head_neck
+Head_and_Neck_Cancer/histologic_grade/g2,Head_and_Neck_Cancer,histologic grade,G2,head_neck
+Head_and_Neck_Cancer/histologic_grade/g3,Head_and_Neck_Cancer,histologic grade,G3,head_neck
+Head_and_Neck_Cancer/hpv_status/negative,Head_and_Neck_Cancer,HPV status,Negative,head_neck
+Head_and_Neck_Cancer/hpv_status/positive,Head_and_Neck_Cancer,HPV status,Positive,head_neck
+Head_and_Neck_Cancer/lymphovascular_invasion/no,Head_and_Neck_Cancer,lymphovascular invasion,NO,head_neck
+Head_and_Neck_Cancer/lymphovascular_invasion/yes,Head_and_Neck_Cancer,lymphovascular invasion,YES,head_neck
+Head_and_Neck_Cancer/morphology_code/8070_3,Head_and_Neck_Cancer,morphology code,8070/3,head_neck
+Head_and_Neck_Cancer/morphology_code/8071_3,Head_and_Neck_Cancer,morphology code,8071/3,head_neck
+Head_and_Neck_Cancer/pathologic_nodal_stage/n0,Head_and_Neck_Cancer,pathologic nodal stage,N0,head_neck
+Head_and_Neck_Cancer/pathologic_nodal_stage/n1,Head_and_Neck_Cancer,pathologic nodal stage,N1,head_neck
+Head_and_Neck_Cancer/pathologic_nodal_stage/n2b,Head_and_Neck_Cancer,pathologic nodal stage,N2b,head_neck
+Head_and_Neck_Cancer/pathologic_nodal_stage/n2c,Head_and_Neck_Cancer,pathologic nodal stage,N2c,head_neck
+Head_and_Neck_Cancer/pathologic_nodal_stage/nx,Head_and_Neck_Cancer,pathologic nodal stage,NX,head_neck
+Head_and_Neck_Cancer/pathologic_stage/stage_ii,Head_and_Neck_Cancer,pathologic stage,Stage II,head_neck
+Head_and_Neck_Cancer/pathologic_stage/stage_iii,Head_and_Neck_Cancer,pathologic stage,Stage III,head_neck
+Head_and_Neck_Cancer/pathologic_stage/stage_iva,Head_and_Neck_Cancer,pathologic stage,Stage IVA,head_neck
+Head_and_Neck_Cancer/pathologic_tumour_extent/t1,Head_and_Neck_Cancer,pathologic tumour extent,T1,head_neck
+Head_and_Neck_Cancer/pathologic_tumour_extent/t2,Head_and_Neck_Cancer,pathologic tumour extent,T2,head_neck
+Head_and_Neck_Cancer/pathologic_tumour_extent/t3,Head_and_Neck_Cancer,pathologic tumour extent,T3,head_neck
+Head_and_Neck_Cancer/pathologic_tumour_extent/t4a,Head_and_Neck_Cancer,pathologic tumour extent,T4a,head_neck
+Head_and_Neck_Cancer/pathologic_tumour_extent/tx,Head_and_Neck_Cancer,pathologic tumour extent,TX,head_neck
+Head_and_Neck_Cancer/perineural_invasion/no,Head_and_Neck_Cancer,perineural invasion,NO,head_neck
+Head_and_Neck_Cancer/perineural_invasion/yes,Head_and_Neck_Cancer,perineural invasion,YES,head_neck
+Head_and_Neck_Cancer/resection_margin/close,Head_and_Neck_Cancer,resection margin,Close,head_neck
+Head_and_Neck_Cancer/resection_margin/negative,Head_and_Neck_Cancer,resection margin,Negative,head_neck
+Head_and_Neck_Cancer/resection_margin/positive,Head_and_Neck_Cancer,resection margin,Positive,head_neck
+Head_and_Neck_Cancer/sex/code_0,Head_and_Neck_Cancer,sex,code 0,head_neck
+Head_and_Neck_Cancer/sex/code_1,Head_and_Neck_Cancer,sex,code 1,head_neck
+Head_and_Neck_Cancer/smoking_history/1,Head_and_Neck_Cancer,smoking history,1,head_neck
+Head_and_Neck_Cancer/smoking_history/2,Head_and_Neck_Cancer,smoking history,2,head_neck
+Head_and_Neck_Cancer/smoking_history/3,Head_and_Neck_Cancer,smoking history,3,head_neck
+Head_and_Neck_Cancer/smoking_history/4,Head_and_Neck_Cancer,smoking history,4,head_neck
+Huntingtons_Disease/age/40_to_60,Huntingtons_Disease,age,40 to 60,blood
+Huntingtons_Disease/age/under_40,Huntingtons_Disease,age,under 40,blood
+Huntingtons_Disease/cag_repeat_count/high,Huntingtons_Disease,CAG repeat count,high,blood
+Huntingtons_Disease/cag_repeat_count/low,Huntingtons_Disease,CAG repeat count,low,blood
+Huntingtons_Disease/cag_repeat_count/mid,Huntingtons_Disease,CAG repeat count,mid,blood
+Huntingtons_Disease/cag_repeat_length/high,Huntingtons_Disease,CAG repeat length,high,blood
+Huntingtons_Disease/cag_repeat_length/low,Huntingtons_Disease,CAG repeat length,low,blood
+Huntingtons_Disease/cag_repeat_length/mid,Huntingtons_Disease,CAG repeat length,mid,blood
+Huntingtons_Disease/disease_stage/prehd_a,Huntingtons_Disease,disease stage,preHD A,blood
+Huntingtons_Disease/disease_stage/prehd_b,Huntingtons_Disease,disease stage,preHD B,blood
+Huntingtons_Disease/disease_stage/zhd_stage1,Huntingtons_Disease,disease stage,zHD stage1,blood
+Huntingtons_Disease/disease_stage/zhd_stage2,Huntingtons_Disease,disease stage,zHD stage2,blood
+Huntingtons_Disease/functional_capacity_score/low,Huntingtons_Disease,functional capacity score,low,blood
+Huntingtons_Disease/functional_capacity_score/mid,Huntingtons_Disease,functional capacity score,mid,blood
+Huntingtons_Disease/motor_score/high,Huntingtons_Disease,motor score,high,blood
+Huntingtons_Disease/motor_score/low,Huntingtons_Disease,motor score,low,blood
+Huntingtons_Disease/motor_score/mid,Huntingtons_Disease,motor score,mid,blood
+Huntingtons_Disease/sex/code_0,Huntingtons_Disease,sex,code 0,blood
+Huntingtons_Disease/sex/code_1,Huntingtons_Disease,sex,code 1,blood
+Huntingtons_Disease/sex_2/code_0,Huntingtons_Disease,sex,code 0,blood
+Huntingtons_Disease/sex_2/code_1,Huntingtons_Disease,sex,code 1,blood
+Hypertension/sex/code_0,Hypertension,sex,code 0,lung
+Hypertrophic_Cardiomyopathy/age/40_to_60,Hypertrophic_Cardiomyopathy,age,40 to 60,heart
+Hypertrophic_Cardiomyopathy/age/under_40,Hypertrophic_Cardiomyopathy,age,under 40,heart
+Hypertrophic_Cardiomyopathy/sex/code_0,Hypertrophic_Cardiomyopathy,sex,code 0,heart
+Hypertrophic_Cardiomyopathy/sex/code_1,Hypertrophic_Cardiomyopathy,sex,code 1,heart
+Intellectual_Disability/age/under_40,Intellectual_Disability,age,under 40,blood
+Intellectual_Disability/age_2/under_40,Intellectual_Disability,age,under 40,brain
+Intellectual_Disability/sex/code_1,Intellectual_Disability,sex,code 1,brain
+Irritable_bowel_syndrome_(IBS)/disease_subtype/ibs_c,Irritable_bowel_syndrome_(IBS),disease subtype,IBS-C,colorectal
+Irritable_bowel_syndrome_(IBS)/disease_subtype/ibs_d,Irritable_bowel_syndrome_(IBS),disease subtype,IBS-D,colorectal
+Irritable_bowel_syndrome_(IBS)/sex/code_0,Irritable_bowel_syndrome_(IBS),sex,code 0,colorectal
+Irritable_bowel_syndrome_(IBS)/sex/code_1,Irritable_bowel_syndrome_(IBS),sex,code 1,colorectal
+Kidney_Chromophobe/age/40_to_60,Kidney_Chromophobe,age,40 to 60,kidney
+Kidney_Chromophobe/sex/code_1,Kidney_Chromophobe,sex,code 1,kidney
+Kidney_Clear_Cell_Carcinoma/age/over_60,Kidney_Clear_Cell_Carcinoma,age,over 60,kidney
+Kidney_Clear_Cell_Carcinoma/age_2/40_to_60,Kidney_Clear_Cell_Carcinoma,age,40 to 60,kidney
+Kidney_Clear_Cell_Carcinoma/age_2/over_60,Kidney_Clear_Cell_Carcinoma,age,over 60,kidney
+Kidney_Clear_Cell_Carcinoma/histologic_grade/g2,Kidney_Clear_Cell_Carcinoma,histologic grade,G2,kidney
+Kidney_Clear_Cell_Carcinoma/histologic_grade/g3,Kidney_Clear_Cell_Carcinoma,histologic grade,G3,kidney
+Kidney_Clear_Cell_Carcinoma/histologic_grade/g4,Kidney_Clear_Cell_Carcinoma,histologic grade,G4,kidney
+Kidney_Clear_Cell_Carcinoma/pathologic_nodal_stage/n0,Kidney_Clear_Cell_Carcinoma,pathologic nodal stage,N0,kidney
+Kidney_Clear_Cell_Carcinoma/pathologic_nodal_stage/nx,Kidney_Clear_Cell_Carcinoma,pathologic nodal stage,NX,kidney
+Kidney_Clear_Cell_Carcinoma/pathologic_stage/stage_i,Kidney_Clear_Cell_Carcinoma,pathologic stage,Stage I,kidney
+Kidney_Clear_Cell_Carcinoma/pathologic_stage/stage_ii,Kidney_Clear_Cell_Carcinoma,pathologic stage,Stage II,kidney
+Kidney_Clear_Cell_Carcinoma/pathologic_stage/stage_iii,Kidney_Clear_Cell_Carcinoma,pathologic stage,Stage III,kidney
+Kidney_Clear_Cell_Carcinoma/pathologic_stage/stage_iv,Kidney_Clear_Cell_Carcinoma,pathologic stage,Stage IV,kidney
+Kidney_Clear_Cell_Carcinoma/sex/code_0,Kidney_Clear_Cell_Carcinoma,sex,code 0,kidney
+Kidney_Clear_Cell_Carcinoma/sex/code_1,Kidney_Clear_Cell_Carcinoma,sex,code 1,kidney
+Kidney_Clear_Cell_Carcinoma/sex_2/code_0,Kidney_Clear_Cell_Carcinoma,sex,code 0,kidney
+Kidney_Papillary_Cell_Carcinoma/age/40_to_60,Kidney_Papillary_Cell_Carcinoma,age,40 to 60,kidney
+Kidney_Papillary_Cell_Carcinoma/age/over_60,Kidney_Papillary_Cell_Carcinoma,age,over 60,kidney
+Kidney_Papillary_Cell_Carcinoma/clinical_nodal_stage/n0,Kidney_Papillary_Cell_Carcinoma,clinical nodal stage,N0,kidney
+Kidney_Papillary_Cell_Carcinoma/clinical_nodal_stage/nx,Kidney_Papillary_Cell_Carcinoma,clinical nodal stage,NX,kidney
+Kidney_Papillary_Cell_Carcinoma/pathologic_nodal_stage/n0,Kidney_Papillary_Cell_Carcinoma,pathologic nodal stage,N0,kidney
+Kidney_Papillary_Cell_Carcinoma/pathologic_nodal_stage/nx,Kidney_Papillary_Cell_Carcinoma,pathologic nodal stage,NX,kidney
+Kidney_Papillary_Cell_Carcinoma/pathologic_stage/stage_i,Kidney_Papillary_Cell_Carcinoma,pathologic stage,Stage I,kidney
+Kidney_Papillary_Cell_Carcinoma/pathologic_stage/stage_iii,Kidney_Papillary_Cell_Carcinoma,pathologic stage,Stage III,kidney
+Kidney_Papillary_Cell_Carcinoma/sex/code_0,Kidney_Papillary_Cell_Carcinoma,sex,code 0,kidney
+Kidney_Papillary_Cell_Carcinoma/sex/code_1,Kidney_Papillary_Cell_Carcinoma,sex,code 1,kidney
+Kidney_Papillary_Cell_Carcinoma/smoking_history/1,Kidney_Papillary_Cell_Carcinoma,smoking history,1,kidney
+Kidney_Papillary_Cell_Carcinoma/smoking_history/2,Kidney_Papillary_Cell_Carcinoma,smoking history,2,kidney
+Kidney_Papillary_Cell_Carcinoma/smoking_history/3,Kidney_Papillary_Cell_Carcinoma,smoking history,3,kidney
+Kidney_Papillary_Cell_Carcinoma/smoking_history/4,Kidney_Papillary_Cell_Carcinoma,smoking history,4,kidney
+Kidney_stones/sex/code_1,Kidney_stones,sex,code 1,kidney
+Large_B-cell_Lymphoma/age/under_40,Large_B-cell_Lymphoma,age,under 40,lymph_node
+Liver_Cancer/age/40_to_60,Liver_Cancer,age,40 to 60,liver
+Liver_Cancer/age/over_60,Liver_Cancer,age,over 60,liver
+Liver_Cancer/age/under_40,Liver_Cancer,age,under 40,liver
+Liver_Cancer/histologic_grade/g1,Liver_Cancer,histologic grade,G1,liver
+Liver_Cancer/histologic_grade/g2,Liver_Cancer,histologic grade,G2,liver
+Liver_Cancer/histologic_grade/g3,Liver_Cancer,histologic grade,G3,liver
+Liver_Cancer/pathologic_nodal_stage/n0,Liver_Cancer,pathologic nodal stage,N0,liver
+Liver_Cancer/pathologic_nodal_stage/nx,Liver_Cancer,pathologic nodal stage,NX,liver
+Liver_Cancer/sex/code_0,Liver_Cancer,sex,code 0,liver
+Liver_Cancer/sex/code_1,Liver_Cancer,sex,code 1,liver
+Lower_Grade_Glioma/age/40_to_60,Lower_Grade_Glioma,age,40 to 60,brain
+Lower_Grade_Glioma/age/under_40,Lower_Grade_Glioma,age,under 40,brain
+Lower_Grade_Glioma/age_2/40_to_60,Lower_Grade_Glioma,age,40 to 60,brain
+Lower_Grade_Glioma/age_2/over_60,Lower_Grade_Glioma,age,over 60,brain
+Lower_Grade_Glioma/age_2/under_40,Lower_Grade_Glioma,age,under 40,brain
+Lower_Grade_Glioma/diagnosis_code/c71_0,Lower_Grade_Glioma,diagnosis code,C71.0,brain
+Lower_Grade_Glioma/diagnosis_code/c71_9,Lower_Grade_Glioma,diagnosis code,C71.9,brain
+Lower_Grade_Glioma/histologic_grade/g2,Lower_Grade_Glioma,histologic grade,G2,brain
+Lower_Grade_Glioma/histologic_grade/g3,Lower_Grade_Glioma,histologic grade,G3,brain
+Lower_Grade_Glioma/histological_subtype/aa_grii,Lower_Grade_Glioma,histological subtype,AA GrII,brain
+Lower_Grade_Glioma/histological_subtype/aoa_grii,Lower_Grade_Glioma,histological subtype,AOA GrII,brain
+Lower_Grade_Glioma/histological_subtype/aod_grii,Lower_Grade_Glioma,histological subtype,AOD GrII,brain
+Lower_Grade_Glioma/histological_type/astrocytoma,Lower_Grade_Glioma,histological type,Astrocytoma,brain
+Lower_Grade_Glioma/histological_type/oligoastrocytoma,Lower_Grade_Glioma,histological type,Oligoastrocytoma,brain
+Lower_Grade_Glioma/histological_type/oligodendroglioma,Lower_Grade_Glioma,histological type,Oligodendroglioma,brain
+Lower_Grade_Glioma/invasiveness_signature/igs_17,Lower_Grade_Glioma,invasiveness signature,IGS-17,brain
+Lower_Grade_Glioma/invasiveness_signature/igs_9,Lower_Grade_Glioma,invasiveness signature,IGS-9,brain
+Lower_Grade_Glioma/morphology_code/9382_3,Lower_Grade_Glioma,morphology code,9382/3,brain
+Lower_Grade_Glioma/morphology_code/9400_3,Lower_Grade_Glioma,morphology code,9400/3,brain
+Lower_Grade_Glioma/morphology_code/9401_3,Lower_Grade_Glioma,morphology code,9401/3,brain
+Lower_Grade_Glioma/morphology_code/9450_3,Lower_Grade_Glioma,morphology code,9450/3,brain
+Lower_Grade_Glioma/morphology_code/9451_3,Lower_Grade_Glioma,morphology code,9451/3,brain
+Lower_Grade_Glioma/sex/code_0,Lower_Grade_Glioma,sex,code 0,brain
+Lower_Grade_Glioma/sex/code_1,Lower_Grade_Glioma,sex,code 1,brain
+Lower_Grade_Glioma/sex_2/code_0,Lower_Grade_Glioma,sex,code 0,brain
+Lower_Grade_Glioma/sex_2/code_1,Lower_Grade_Glioma,sex,code 1,brain
+Lower_Grade_Glioma/topography_code/c71_0,Lower_Grade_Glioma,topography code,C71.0,brain
+Lower_Grade_Glioma/topography_code/c71_9,Lower_Grade_Glioma,topography code,C71.9,brain
+Lower_Grade_Glioma/type_of_surgery/biopsy,Lower_Grade_Glioma,type of surgery,Biopsy,brain
+Lower_Grade_Glioma/type_of_surgery/partial_removal,Lower_Grade_Glioma,type of surgery,Partial removal,brain
+Lower_Grade_Glioma/type_of_surgery/total_removal,Lower_Grade_Glioma,type of surgery,Total removal,brain
+Lung_Cancer/age/40_to_60,Lung_Cancer,age,40 to 60,lung
+Lung_Cancer/age/over_60,Lung_Cancer,age,over 60,lung
+Lung_Cancer/anatomic_subdivision/l_lower,Lung_Cancer,anatomic subdivision,L-Lower,lung
+Lung_Cancer/anatomic_subdivision/l_upper,Lung_Cancer,anatomic subdivision,L-Upper,lung
+Lung_Cancer/anatomic_subdivision/r_lower,Lung_Cancer,anatomic subdivision,R-Lower,lung
+Lung_Cancer/anatomic_subdivision/r_middle,Lung_Cancer,anatomic subdivision,R-Middle,lung
+Lung_Cancer/anatomic_subdivision/r_upper,Lung_Cancer,anatomic subdivision,R-Upper,lung
+Lung_Cancer/diagnosis_code/c34_1,Lung_Cancer,diagnosis code,C34.1,lung
+Lung_Cancer/diagnosis_code/c34_2,Lung_Cancer,diagnosis code,C34.2,lung
+Lung_Cancer/diagnosis_code/c34_3,Lung_Cancer,diagnosis code,C34.3,lung
+Lung_Cancer/diagnosis_code/c34_9,Lung_Cancer,diagnosis code,C34.9,lung
+Lung_Cancer/pathologic_nodal_stage/n0,Lung_Cancer,pathologic nodal stage,N0,lung
+Lung_Cancer/pathologic_nodal_stage/n1,Lung_Cancer,pathologic nodal stage,N1,lung
+Lung_Cancer/pathologic_nodal_stage/n2,Lung_Cancer,pathologic nodal stage,N2,lung
+Lung_Cancer/sex/code_0,Lung_Cancer,sex,code 0,lung
+Lung_Cancer/sex/code_1,Lung_Cancer,sex,code 1,lung
+Lung_Cancer/smoking_category/current_reformed_smoker_for_15_years,Lung_Cancer,smoking category,Current reformed smoker for > 15 years,lung
+Lung_Cancer/smoking_category/current_reformed_smoker_for_lt_or_15_years,Lung_Cancer,smoking category,Current reformed smoker for < or = 15 years,lung
+Lung_Cancer/smoking_category/current_smoker,Lung_Cancer,smoking category,Current smoker,lung
+Lung_Cancer/smoking_category/lifelong_non_smoker,Lung_Cancer,smoking category,Lifelong Non-smoker,lung
+Lung_Cancer/smoking_history/1,Lung_Cancer,smoking history,1,lung
+Lung_Cancer/smoking_history/2,Lung_Cancer,smoking history,2,lung
+Lung_Cancer/smoking_history/3,Lung_Cancer,smoking history,3,lung
+Lung_Cancer/smoking_history/4,Lung_Cancer,smoking history,4,lung
+Lung_Cancer/topography_code/c34_1,Lung_Cancer,topography code,C34.1,lung
+Lung_Cancer/topography_code/c34_2,Lung_Cancer,topography code,C34.2,lung
+Lung_Cancer/topography_code/c34_3,Lung_Cancer,topography code,C34.3,lung
+Lung_Cancer/topography_code/c34_9,Lung_Cancer,topography code,C34.9,lung
+Melanoma/age/40_to_60,Melanoma,age,40 to 60,skin
+Melanoma/age/over_60,Melanoma,age,over 60,skin
+Melanoma/age/under_40,Melanoma,age,under 40,skin
+Melanoma/sex/code_0,Melanoma,sex,code 0,skin
+Melanoma/sex/code_1,Melanoma,sex,code 1,skin
+Melanoma/tumour_site/distant_metastasis,Melanoma,tumour site,Distant Metastasis,skin
+Melanoma/tumour_site/primary_tumor,Melanoma,tumour site,Primary Tumor,skin
+Melanoma/tumour_site/regional_cutaneous_or_subcutaneous_tissue_includes_satellite_and_in_transit_metastasis,Melanoma,tumour site,Regional Cutaneous or Subcutaneous Tissue (includes satellite and in-transit metastasis),skin
+Melanoma/tumour_site/regional_lymph_node,Melanoma,tumour site,Regional Lymph Node,skin
+Mesothelioma/age/40_to_60,Mesothelioma,age,40 to 60,pleura
+Mesothelioma/age/over_60,Mesothelioma,age,over 60,pleura
+Mesothelioma/sex/code_1,Mesothelioma,sex,code 1,pleura
+Metabolic_Rate/age/40_to_60,Metabolic_Rate,age,40 to 60,blood
+Metabolic_Rate/age_2/40_to_60,Metabolic_Rate,age,40 to 60,skin
+Metabolic_Rate/age_2/under_40,Metabolic_Rate,age,under 40,skin
+Metabolic_Rate/insulin_sensitivity/insulin_resistant,Metabolic_Rate,insulin sensitivity,insulin resistant,skin
+Metabolic_Rate/insulin_sensitivity/insulin_sensitive,Metabolic_Rate,insulin sensitivity,insulin sensitive,skin
+Multiple_sclerosis/age/40_to_60,Multiple_sclerosis,age,40 to 60,brain
+Multiple_sclerosis/age_2/40_to_60,Multiple_sclerosis,age,40 to 60,brain
+Multiple_sclerosis/age_2/over_60,Multiple_sclerosis,age,over 60,brain
+Multiple_sclerosis/age_3/40_to_60,Multiple_sclerosis,age,40 to 60,brain
+Multiple_sclerosis/age_3/over_60,Multiple_sclerosis,age,over 60,brain
+Multiple_sclerosis/disease_course/short,Multiple_sclerosis,disease course,short,brain
+Multiple_sclerosis/disease_course/spms,Multiple_sclerosis,disease course,SPMS,brain
+Multiple_sclerosis/hla_drb1_15_status/15_01,Multiple_sclerosis,HLA-DRB1*15 status,15:01,brain
+Multiple_sclerosis/hla_drb1_15_status/other,Multiple_sclerosis,HLA-DRB1*15 status,Other,brain
+Multiple_sclerosis/hla_drb3_allele/01_01_01g,Multiple_sclerosis,HLA-DRB3 allele,01:01:01G,brain
+Multiple_sclerosis/hla_drb3_allele/absent,Multiple_sclerosis,HLA-DRB3 allele,absent,brain
+Multiple_sclerosis/hla_drb4_allele_first/01_01_01g,Multiple_sclerosis,HLA-DRB4 allele (first),01:01:01G,brain
+Multiple_sclerosis/hla_drb4_allele_first/absent,Multiple_sclerosis,HLA-DRB4 allele (first),absent,brain
+Multiple_sclerosis/hla_drb4_allele_second/01_01_01,Multiple_sclerosis,HLA-DRB4 allele (second),01:01:01,brain
+Multiple_sclerosis/hla_drb4_allele_second/absent,Multiple_sclerosis,HLA-DRB4 allele (second),absent,brain
+Multiple_sclerosis/hla_drb5_allele/01_01_01,Multiple_sclerosis,HLA-DRB5 allele,01:01:01,brain
+Multiple_sclerosis/hla_drb5_allele/absent,Multiple_sclerosis,HLA-DRB5 allele,absent,brain
+Multiple_sclerosis/hla_drb5_allele_2/01_01_01,Multiple_sclerosis,HLA-DRB5 allele,01:01:01,brain
+Multiple_sclerosis/hla_drb5_allele_2/absent,Multiple_sclerosis,HLA-DRB5 allele,absent,brain
+Multiple_sclerosis/hla_status/01_01_01g,Multiple_sclerosis,HLA status,01:01:01G,brain
+Multiple_sclerosis/hla_status/15_01,Multiple_sclerosis,HLA status,15:01,brain
+Multiple_sclerosis/sex/code_0,Multiple_sclerosis,sex,code 0,brain
+Multiple_sclerosis/sex_2/code_0,Multiple_sclerosis,sex,code 0,brain
+Multiple_sclerosis/sex_3/code_0,Multiple_sclerosis,sex,code 0,brain
+Multiple_sclerosis/tissue_block/low,Multiple_sclerosis,tissue block,low,brain
+Multiple_sclerosis/tissue_block/mid,Multiple_sclerosis,tissue block,mid,brain
+Obesity/sex/code_1,Obesity,sex,code 1,skin
+Obstructive_sleep_apnea/age/40_to_60,Obstructive_sleep_apnea,age,40 to 60,blood
+Obstructive_sleep_apnea/sex/code_1,Obstructive_sleep_apnea,sex,code 1,blood
+Ocular_Melanomas/age/40_to_60,Ocular_Melanomas,age,40 to 60,uvea
+Ocular_Melanomas/age/over_60,Ocular_Melanomas,age,over 60,uvea
+Ocular_Melanomas/sex/code_0,Ocular_Melanomas,sex,code 0,uvea
+Ocular_Melanomas/sex/code_1,Ocular_Melanomas,sex,code 1,uvea
+Osteoarthritis/age/over_60,Osteoarthritis,age,over 60,cartilage
+Osteoarthritis/sex/code_0,Osteoarthritis,sex,code 0,cartilage
+Ovarian_Cancer/age/40_to_60,Ovarian_Cancer,age,40 to 60,ovary
+Ovarian_Cancer/age/over_60,Ovarian_Cancer,age,over 60,ovary
+Ovarian_Cancer/age_2/40_to_60,Ovarian_Cancer,age,40 to 60,ovary
+Ovarian_Cancer/age_2/over_60,Ovarian_Cancer,age,over 60,ovary
+Ovarian_Cancer/anatomic_subdivision/bilateral,Ovarian_Cancer,anatomic subdivision,Bilateral,ovary
+Ovarian_Cancer/anatomic_subdivision/left,Ovarian_Cancer,anatomic subdivision,Left,ovary
+Ovarian_Cancer/anatomic_subdivision/right,Ovarian_Cancer,anatomic subdivision,Right,ovary
+Ovarian_Cancer/body_mass_index/high,Ovarian_Cancer,body mass index,high,ovary
+Ovarian_Cancer/body_mass_index/low,Ovarian_Cancer,body mass index,low,ovary
+Ovarian_Cancer/body_mass_index/mid,Ovarian_Cancer,body mass index,mid,ovary
+Ovarian_Cancer/clinical_stage/stage_iiic,Ovarian_Cancer,clinical stage,Stage IIIC,ovary
+Ovarian_Cancer/clinical_stage/stage_iv,Ovarian_Cancer,clinical stage,Stage IV,ovary
+Ovarian_Cancer/histologic_grade/g2,Ovarian_Cancer,histologic grade,G2,ovary
+Ovarian_Cancer/histologic_grade/g3,Ovarian_Cancer,histologic grade,G3,ovary
+Ovarian_Cancer/norepinephrine_content/0,Ovarian_Cancer,norepinephrine content,0,ovary
+Ovarian_Cancer/norepinephrine_content/1,Ovarian_Cancer,norepinephrine content,1,ovary
+Pancreatic_Cancer/age/40_to_60,Pancreatic_Cancer,age,40 to 60,pancreas
+Pancreatic_Cancer/age/over_60,Pancreatic_Cancer,age,over 60,pancreas
+Pancreatic_Cancer/grading_system/four_tier,Pancreatic_Cancer,grading system,Four Tier,pancreas
+Pancreatic_Cancer/grading_system/three_tier,Pancreatic_Cancer,grading system,Three Tier,pancreas
+Pancreatic_Cancer/histologic_grade/g1,Pancreatic_Cancer,histologic grade,G1,pancreas
+Pancreatic_Cancer/histologic_grade/g2,Pancreatic_Cancer,histologic grade,G2,pancreas
+Pancreatic_Cancer/histologic_grade/g3,Pancreatic_Cancer,histologic grade,G3,pancreas
+Pancreatic_Cancer/pathologic_nodal_stage/n0,Pancreatic_Cancer,pathologic nodal stage,N0,pancreas
+Pancreatic_Cancer/pathologic_nodal_stage/n1,Pancreatic_Cancer,pathologic nodal stage,N1,pancreas
+Pancreatic_Cancer/sex/code_0,Pancreatic_Cancer,sex,code 0,pancreas
+Pancreatic_Cancer/sex/code_1,Pancreatic_Cancer,sex,code 1,pancreas
+Parkinsons_Disease/age/40_to_60,Parkinsons_Disease,age,40 to 60,blood
+Parkinsons_Disease/age/over_60,Parkinsons_Disease,age,over 60,blood
+Parkinsons_Disease/age_2/40_to_60,Parkinsons_Disease,age,40 to 60,blood
+Parkinsons_Disease/progression_rate/rapid_progression_parkinson_s_disease_patient,Parkinsons_Disease,progression rate,Rapid progression Parkinson's Disease patient,blood
+Parkinsons_Disease/progression_rate/slow_progression_parkinson_s_disease_patient,Parkinsons_Disease,progression rate,Slow progression Parkinson's Disease patient,blood
+Parkinsons_Disease/sex/code_0,Parkinsons_Disease,sex,code 0,blood
+Parkinsons_Disease/sex/code_1,Parkinsons_Disease,sex,code 1,blood
+Parkinsons_Disease/sex_2/code_0,Parkinsons_Disease,sex,code 0,blood
+Parkinsons_Disease/sex_2/code_1,Parkinsons_Disease,sex,code 1,blood
+Pheochromocytoma_and_Paraganglioma/age/under_40,Pheochromocytoma_and_Paraganglioma,age,under 40,adrenal
+Pheochromocytoma_and_Paraganglioma/age_2/40_to_60,Pheochromocytoma_and_Paraganglioma,age,40 to 60,adrenal
+Pheochromocytoma_and_Paraganglioma/age_2/over_60,Pheochromocytoma_and_Paraganglioma,age,over 60,adrenal
+Pheochromocytoma_and_Paraganglioma/age_2/under_40,Pheochromocytoma_and_Paraganglioma,age,under 40,adrenal
+Pheochromocytoma_and_Paraganglioma/morphology_code/8700_0,Pheochromocytoma_and_Paraganglioma,morphology code,8700/0,adrenal
+Pheochromocytoma_and_Paraganglioma/morphology_code/8700_3,Pheochromocytoma_and_Paraganglioma,morphology code,8700/3,adrenal
+Pheochromocytoma_and_Paraganglioma/sex/code_0,Pheochromocytoma_and_Paraganglioma,sex,code 0,adrenal
+Pheochromocytoma_and_Paraganglioma/sex/code_1,Pheochromocytoma_and_Paraganglioma,sex,code 1,adrenal
+Pheochromocytoma_and_Paraganglioma/tumour_site/adrenal_gland,Pheochromocytoma_and_Paraganglioma,tumour site,Adrenal gland,adrenal
+Pheochromocytoma_and_Paraganglioma/tumour_site/extra_adrenal_site,Pheochromocytoma_and_Paraganglioma,tumour site,Extra-adrenal Site,adrenal
+Post-Traumatic_Stress_Disorder/age/under_40,Post-Traumatic_Stress_Disorder,age,under 40,blood
+Post-Traumatic_Stress_Disorder/sex/code_1,Post-Traumatic_Stress_Disorder,sex,code 1,blood
+Prostate_Cancer/age/40_to_60,Prostate_Cancer,age,40 to 60,prostate
+Prostate_Cancer/age/over_60,Prostate_Cancer,age,over 60,prostate
+Prostate_Cancer/age_2/40_to_60,Prostate_Cancer,age,40 to 60,prostate
+Prostate_Cancer/age_2/over_60,Prostate_Cancer,age,over 60,prostate
+Prostate_Cancer/ancestry/aam,Prostate_Cancer,ancestry,AAM,prostate
+Prostate_Cancer/ancestry/naam,Prostate_Cancer,ancestry,NAAM,prostate
+Prostate_Cancer/morphology_code/8140_3,Prostate_Cancer,morphology code,8140/3,prostate
+Prostate_Cancer/morphology_code/8550_3,Prostate_Cancer,morphology code,8550/3,prostate
+Prostate_Cancer/pathologic_nodal_stage/n0,Prostate_Cancer,pathologic nodal stage,N0,prostate
+Prostate_Cancer/pathologic_nodal_stage/n1,Prostate_Cancer,pathologic nodal stage,N1,prostate
+Prostate_Cancer/pathologic_tumour_extent/t2c,Prostate_Cancer,pathologic tumour extent,T2c,prostate
+Prostate_Cancer/pathologic_tumour_extent/t3a,Prostate_Cancer,pathologic tumour extent,T3a,prostate
+Prostate_Cancer/pathologic_tumour_extent/t3b,Prostate_Cancer,pathologic tumour extent,T3b,prostate
+Prostate_Cancer/primary_gleason_pattern/3,Prostate_Cancer,primary Gleason pattern,3,prostate
+Prostate_Cancer/primary_gleason_pattern/4,Prostate_Cancer,primary Gleason pattern,4,prostate
+Prostate_Cancer/secondary_gleason_pattern/3,Prostate_Cancer,secondary Gleason pattern,3,prostate
+Prostate_Cancer/secondary_gleason_pattern/4,Prostate_Cancer,secondary Gleason pattern,4,prostate
+Psoriasis/lesional_status/ls,Psoriasis,lesional status,LS,skin
+Psoriasis/lesional_status/nl,Psoriasis,lesional status,NL,skin
+Psoriasis/pasi_score/high,Psoriasis,PASI score,high,skin
+Psoriasis/pasi_score/low,Psoriasis,PASI score,low,skin
+Psoriasis/pasi_score/mid,Psoriasis,PASI score,mid,skin
+Psoriasis/patient_index/high,Psoriasis,patient index,high,skin
+Psoriasis/patient_index/low,Psoriasis,patient index,low,skin
+Psoriasis/patient_index/mid,Psoriasis,patient index,mid,skin
+Psoriatic_Arthritis/sex/code_0,Psoriatic_Arthritis,sex,code 0,blood
+Rectal_Cancer/age/40_to_60,Rectal_Cancer,age,40 to 60,colorectal
+Rectal_Cancer/age/over_60,Rectal_Cancer,age,over 60,colorectal
+Rectal_Cancer/age_2/40_to_60,Rectal_Cancer,age,40 to 60,colorectal
+Rectal_Cancer/age_2/over_60,Rectal_Cancer,age,over 60,colorectal
+Rectal_Cancer/anatomic_subdivision/rectosigmoid_junction,Rectal_Cancer,anatomic subdivision,Rectosigmoid Junction,colorectal
+Rectal_Cancer/anatomic_subdivision/rectum,Rectal_Cancer,anatomic subdivision,Rectum,colorectal
+Rectal_Cancer/clinical_lymph_node_status/0,Rectal_Cancer,clinical lymph node status,0,colorectal
+Rectal_Cancer/clinical_lymph_node_status/1,Rectal_Cancer,clinical lymph node status,1,colorectal
+Rectal_Cancer/clinical_tumour_stage_uicc/ii,Rectal_Cancer,clinical tumour stage (UICC),II,colorectal
+Rectal_Cancer/clinical_tumour_stage_uicc/iii,Rectal_Cancer,clinical tumour stage (UICC),III,colorectal
+Rectal_Cancer/diagnosis_code/c19,Rectal_Cancer,diagnosis code,C19,colorectal
+Rectal_Cancer/diagnosis_code/c20,Rectal_Cancer,diagnosis code,C20,colorectal
+Rectal_Cancer/kras_mutation/kras_mutant,Rectal_Cancer,KRAS mutation,KRAS-mutant,colorectal
+Rectal_Cancer/kras_mutation/kras_wild_type,Rectal_Cancer,KRAS mutation,KRAS-wild-type,colorectal
+Rectal_Cancer/sex/code_0,Rectal_Cancer,sex,code 0,colorectal
+Rectal_Cancer/sex/code_1,Rectal_Cancer,sex,code 1,colorectal
+Rectal_Cancer/sex_2/code_0,Rectal_Cancer,sex,code 0,colorectal
+Rectal_Cancer/sex_2/code_1,Rectal_Cancer,sex,code 1,colorectal
+Rectal_Cancer/topography_code/c19_9,Rectal_Cancer,topography code,C19.9,colorectal
+Rectal_Cancer/topography_code/c20_9,Rectal_Cancer,topography code,C20.9,colorectal
+Sarcoma/age/over_60,Sarcoma,age,over 60,soft_tissue
+Sarcoma/age_2/over_60,Sarcoma,age,over 60,soft_tissue
+Sarcoma/age_3/40_to_60,Sarcoma,age,40 to 60,soft_tissue
+Sarcoma/metastasis/0,Sarcoma,metastasis,0,soft_tissue
+Sarcoma/metastasis/1,Sarcoma,metastasis,1,soft_tissue
+Sarcoma/sex/code_0,Sarcoma,sex,code 0,soft_tissue
+Sarcoma/sex/code_1,Sarcoma,sex,code 1,soft_tissue
+Sarcoma/sex_2/code_1,Sarcoma,sex,code 1,soft_tissue
+Sarcoma/survival_status/0,Sarcoma,survival status,0,soft_tissue
+Sarcoma/survival_status/1,Sarcoma,survival status,1,soft_tissue
+Sjögrens_Syndrome/anti_ssa_antibody/negative,Sjögrens_Syndrome,anti-SSA antibody,Negative,blood
+Sjögrens_Syndrome/anti_ssa_antibody/positive,Sjögrens_Syndrome,anti-SSA antibody,Positive,blood
+Sjögrens_Syndrome/anti_ssb_antibody/negative,Sjögrens_Syndrome,anti-SSB antibody,Negative,blood
+Sjögrens_Syndrome/anti_ssb_antibody/positive,Sjögrens_Syndrome,anti-SSB antibody,Positive,blood
+Sjögrens_Syndrome/fatigue/high,Sjögrens_Syndrome,fatigue,High,blood
+Sjögrens_Syndrome/fatigue/mid,Sjögrens_Syndrome,fatigue,Mid,blood
+Sjögrens_Syndrome/sex/code_0,Sjögrens_Syndrome,sex,code 0,blood
+Stomach_Cancer/age/40_to_60,Stomach_Cancer,age,40 to 60,stomach
+Stomach_Cancer/age/over_60,Stomach_Cancer,age,over 60,stomach
+Stomach_Cancer/anatomic_subdivision/antrum_distal,Stomach_Cancer,anatomic subdivision,Antrum/Distal,stomach
+Stomach_Cancer/anatomic_subdivision/cardia_proximal,Stomach_Cancer,anatomic subdivision,Cardia/Proximal,stomach
+Stomach_Cancer/anatomic_subdivision/fundus_body,Stomach_Cancer,anatomic subdivision,Fundus/Body,stomach
+Stomach_Cancer/anatomic_subdivision/gastroesophageal_junction,Stomach_Cancer,anatomic subdivision,Gastroesophageal Junction,stomach
+Stomach_Cancer/diagnosis_code/c16_0,Stomach_Cancer,diagnosis code,C16.0,stomach
+Stomach_Cancer/diagnosis_code/c16_1,Stomach_Cancer,diagnosis code,C16.1,stomach
+Stomach_Cancer/diagnosis_code/c16_2,Stomach_Cancer,diagnosis code,C16.2,stomach
+Stomach_Cancer/diagnosis_code/c16_3,Stomach_Cancer,diagnosis code,C16.3,stomach
+Stomach_Cancer/histologic_grade/g2,Stomach_Cancer,histologic grade,G2,stomach
+Stomach_Cancer/histologic_grade/g3,Stomach_Cancer,histologic grade,G3,stomach
+Stomach_Cancer/histological_type/stomach_adenocarcinoma_diffuse_type,Stomach_Cancer,histological type,"Stomach, Adenocarcinoma, Diffuse Type",stomach
+Stomach_Cancer/histological_type/stomach_adenocarcinoma_not_otherwise_specified_nos,Stomach_Cancer,histological type,"Stomach, Adenocarcinoma, Not Otherwise Specified (NOS)",stomach
+Stomach_Cancer/histological_type/stomach_intestinal_adenocarcinoma_not_otherwise_specified_nos,Stomach_Cancer,histological type,"Stomach, Intestinal Adenocarcinoma, Not Otherwise Specified (NOS)",stomach
+Stomach_Cancer/histological_type/stomach_intestinal_adenocarcinoma_tubular_type,Stomach_Cancer,histological type,"Stomach, Intestinal Adenocarcinoma, Tubular Type",stomach
+Stomach_Cancer/morphology_code/8140_3,Stomach_Cancer,morphology code,8140/3,stomach
+Stomach_Cancer/morphology_code/8144_3,Stomach_Cancer,morphology code,8144/3,stomach
+Stomach_Cancer/morphology_code/8145_3,Stomach_Cancer,morphology code,8145/3,stomach
+Stomach_Cancer/morphology_code/8211_3,Stomach_Cancer,morphology code,8211/3,stomach
+Stomach_Cancer/pathologic_nodal_stage/n0,Stomach_Cancer,pathologic nodal stage,N0,stomach
+Stomach_Cancer/pathologic_nodal_stage/n1,Stomach_Cancer,pathologic nodal stage,N1,stomach
+Stomach_Cancer/pathologic_nodal_stage/n2,Stomach_Cancer,pathologic nodal stage,N2,stomach
+Stomach_Cancer/pathologic_nodal_stage/n3a,Stomach_Cancer,pathologic nodal stage,N3a,stomach
+Stomach_Cancer/sex/code_0,Stomach_Cancer,sex,code 0,stomach
+Stomach_Cancer/sex/code_1,Stomach_Cancer,sex,code 1,stomach
+Stomach_Cancer/topography_code/c16_0,Stomach_Cancer,topography code,C16.0,stomach
+Stomach_Cancer/topography_code/c16_1,Stomach_Cancer,topography code,C16.1,stomach
+Stomach_Cancer/topography_code/c16_2,Stomach_Cancer,topography code,C16.2,stomach
+Stomach_Cancer/topography_code/c16_3,Stomach_Cancer,topography code,C16.3,stomach
+Stroke/age/over_60,Stroke,age,over 60,blood
+Stroke/age_2/over_60,Stroke,age,over 60,vessel
+Stroke/sex/code_0,Stroke,sex,code 0,blood
+Substance_Use_Disorder/age/40_to_60,Substance_Use_Disorder,age,40 to 60,blood
+Substance_Use_Disorder/sex/code_1,Substance_Use_Disorder,sex,code 1,blood
+Testicular_Cancer/age/under_40,Testicular_Cancer,age,under 40,testis
+Testicular_Cancer/clinical_tumour_extent/t1,Testicular_Cancer,clinical tumour extent,T1,testis
+Testicular_Cancer/clinical_tumour_extent/t2,Testicular_Cancer,clinical tumour extent,T2,testis
+Testicular_Cancer/diagnosis_code/c62_9,Testicular_Cancer,diagnosis code,C62.9,testis
+Testicular_Cancer/diagnosis_code/c62_90,Testicular_Cancer,diagnosis code,C62.90,testis
+Testicular_Cancer/lymphovascular_invasion/no,Testicular_Cancer,lymphovascular invasion,NO,testis
+Testicular_Cancer/lymphovascular_invasion/yes,Testicular_Cancer,lymphovascular invasion,YES,testis
+Testicular_Cancer/pathologic_nodal_stage/n0,Testicular_Cancer,pathologic nodal stage,N0,testis
+Testicular_Cancer/pathologic_nodal_stage/nx,Testicular_Cancer,pathologic nodal stage,NX,testis
+Testicular_Cancer/pathologic_tumour_extent/t1,Testicular_Cancer,pathologic tumour extent,T1,testis
+Testicular_Cancer/pathologic_tumour_extent/t2,Testicular_Cancer,pathologic tumour extent,T2,testis
+Thymoma/age/40_to_60,Thymoma,age,40 to 60,thymus
+Thymoma/age/over_60,Thymoma,age,over 60,thymus
+Thymoma/diagnosis_code/c37,Thymoma,diagnosis code,C37,thymus
+Thymoma/diagnosis_code/c38_1,Thymoma,diagnosis code,C38.1,thymus
+Thymoma/masaoka_stage/i,Thymoma,Masaoka stage,I,thymus
+Thymoma/masaoka_stage/iia,Thymoma,Masaoka stage,IIa,thymus
+Thymoma/sex/code_0,Thymoma,sex,code 0,thymus
+Thymoma/sex/code_1,Thymoma,sex,code 1,thymus
+Thymoma/topography_code/c37_9,Thymoma,topography code,C37.9,thymus
+Thymoma/topography_code/c38_1,Thymoma,topography code,C38.1,thymus
+Thyroid_Cancer/age/40_to_60,Thyroid_Cancer,age,40 to 60,thyroid
+Thyroid_Cancer/age/over_60,Thyroid_Cancer,age,over 60,thyroid
+Thyroid_Cancer/age/under_40,Thyroid_Cancer,age,under 40,thyroid
+Thyroid_Cancer/extrathyroidal_extension/minimal_t3,Thyroid_Cancer,extrathyroidal extension,Minimal (T3),thyroid
+Thyroid_Cancer/extrathyroidal_extension/not_recorded,Thyroid_Cancer,extrathyroidal extension,not recorded,thyroid
+Thyroid_Cancer/histological_type/thyroid_papillary_carcinoma_classical_usual,Thyroid_Cancer,histological type,Thyroid Papillary Carcinoma - Classical/usual,thyroid
+Thyroid_Cancer/histological_type/thyroid_papillary_carcinoma_follicular_ge_99_follicular_patterned,Thyroid_Cancer,histological type,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned),thyroid
+Thyroid_Cancer/histological_type/thyroid_papillary_carcinoma_tall_cell_ge_50_tall_cell_features,Thyroid_Cancer,histological type,Thyroid Papillary Carcinoma - Tall Cell (>= 50% tall cell features),thyroid
+Thyroid_Cancer/pathologic_nodal_stage/n0,Thyroid_Cancer,pathologic nodal stage,N0,thyroid
+Thyroid_Cancer/pathologic_nodal_stage/n1,Thyroid_Cancer,pathologic nodal stage,N1,thyroid
+Thyroid_Cancer/pathologic_nodal_stage/n1a,Thyroid_Cancer,pathologic nodal stage,N1a,thyroid
+Thyroid_Cancer/pathologic_nodal_stage/n1b,Thyroid_Cancer,pathologic nodal stage,N1b,thyroid
+Thyroid_Cancer/pathologic_nodal_stage/nx,Thyroid_Cancer,pathologic nodal stage,NX,thyroid
+Thyroid_Cancer/pathologic_stage/stage_i,Thyroid_Cancer,pathologic stage,Stage I,thyroid
+Thyroid_Cancer/pathologic_stage/stage_ii,Thyroid_Cancer,pathologic stage,Stage II,thyroid
+Thyroid_Cancer/pathologic_stage/stage_iii,Thyroid_Cancer,pathologic stage,Stage III,thyroid
+Thyroid_Cancer/pathologic_stage/stage_iva,Thyroid_Cancer,pathologic stage,Stage IVA,thyroid
+Thyroid_Cancer/pathologic_tumour_extent/t1,Thyroid_Cancer,pathologic tumour extent,T1,thyroid
+Thyroid_Cancer/pathologic_tumour_extent/t1b,Thyroid_Cancer,pathologic tumour extent,T1b,thyroid
+Thyroid_Cancer/pathologic_tumour_extent/t2,Thyroid_Cancer,pathologic tumour extent,T2,thyroid
+Thyroid_Cancer/pathologic_tumour_extent/t3,Thyroid_Cancer,pathologic tumour extent,T3,thyroid
+Thyroid_Cancer/sex/code_0,Thyroid_Cancer,sex,code 0,thyroid
+Thyroid_Cancer/sex/code_1,Thyroid_Cancer,sex,code 1,thyroid
+Uterine_Carcinosarcoma/age/over_60,Uterine_Carcinosarcoma,age,over 60,uterus_endometrium

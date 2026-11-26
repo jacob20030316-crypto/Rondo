@@ -1,0 +1,17 @@
+{
+ "pair_id": "COVID-19||Irritable_bowel_syndrome_(IBS)",
+ "programme": "SNAI1 as the EMT/EndMT driver, repressing CDH1 and other adherens-junction genes with HDAC3 acting as its transcriptional co-repressor, while PIAS4-mediated SUMOylation stabilizes/modifies this repressor complex — together a barrier-dismantling module rather than a single 'immune' pathway.",
+ "carrying_factors": [
+  "SNAI1",
+  "HDAC3",
+  "PIAS4"
+ ],
+ "role_in_a": "In COVID-19 the record places SNAI1 in endothelial-to-mesenchymal transition of the vasculature (PMID 39888478), HDAC3 in epigenetic control of inflammatory promoters including TLR4/TNF (PMID 36840831, 36841549), and PIAS4 in SUMOylation-dependent control of ACE2 (PMID 36057605) — consistent with a barrier-loss/EMT-like programme operating alongside viral entry regulation in infected tissue.",
+ "role_in_b": "In IBS this same module is expected to run in colonic epithelium: SNAI1 repressing CDH1/E-cadherin and other junctional genes would weaken the epithelial barrier, consistent with the increased intestinal permeability long described in IBS. The one retrieved IBS paper for HDAC3 (PMID 35600618) supports histone-acetylation involvement in IBS, but through amygdala/visceral-hypersensitivity biology, not gut epithelial CDH1 repression — so this role is inferred, not shown by the record.",
+ "shared_axis": "Both diseases involve loss of barrier integrity in the tissue where the network was built — endothelial in COVID-19, epithelial in IBS — and the same SNAI1/HDAC3-repression/PIAS4-SUMOylation module that dismantles adherens junctions in one context is a plausible candidate for doing the same job in the other, even though the two tissues and the specific junctional targets differ.",
+ "verdict": "supported",
+ "support_strength": "moderate",
+ "reasoning": "All three carrying factors are independently placed in COVID-19 by the retrieved literature, and the module (Snail-driven junctional repression, HDAC-assisted, SUMOylation-modified) is a real, nameable pathway rather than an ad hoc grouping. But nothing in the record places SNAI1 or PIAS4 in IBS, and the one IBS-side paper for HDAC3 is off-axis (pain circuitry, not epithelium), so the IBS half of the story rests on general knowledge of IBS barrier dysfunction rather than on what was retrieved — and the PIAS4 paper itself documents ACE2 SUMOylation, not Snail SUMOylation, so even the COVID-19 evidence supports PIAS4's relevance more than this specific mechanism.",
+ "support": "PMID 39888478 — SNAI1-linked endothelial-mesenchymal transition in COVID-19 vasculature; PMID 36841549 and PMID 36840831 — HDAC3 activity and epigenetic regulation of TLR4/TNF in COVID-19; PMID 36057605 — PIAS4-mediated SUMOylation of ACE2 in COVID-19 (different substrate than proposed here, so indirect support for PIAS4's relevance rather than for the Snail-stabilization mechanism); PMID 35600618 — HDAC3/histone acetylation in IBS via amygdala visceral hypersensitivity (tangential, not epithelial).",
+ "how_to_falsify": "In colonic epithelial cell lines or IBS mucosal biopsies, test whether SNAI1 occupies the CDH1 promoter together with HDAC3 (ChIP for both factors) and whether PIAS4 knockdown reduces SNAI1 SUMOylation and CDH1 repression; run the same assay in SARS-CoV-2-infected endothelial cells. If SNAI1/HDAC3 co-occupancy or PIAS4-dependent SNAI1 SUMOylation is absent in either tissue, or CDH1 repression does not track with the module's activity, the shared-module account fails."
+}

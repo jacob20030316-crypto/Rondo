@@ -1,0 +1,398 @@
+{
+ "Acute_Myeloid_Leukemia": {
+  "conditions": []
+ },
+ "Adrenocortical_Cancer": {
+  "conditions": []
+ },
+ "Age-Related_Macular_Degeneration": {
+  "conditions": []
+ },
+ "Alcohol_Flush_Reaction": {
+  "conditions": []
+ },
+ "Allergies": {
+  "conditions": []
+ },
+ "Alopecia": {
+  "conditions": []
+ },
+ "Alzheimers_Disease": {
+  "conditions": []
+ },
+ "Amyotrophic_Lateral_Sclerosis": {
+  "conditions": []
+ },
+ "Angelman_Syndrome": {
+  "conditions": []
+ },
+ "Aniridia": {
+  "conditions": []
+ },
+ "Ankylosing_Spondylitis": {
+  "conditions": []
+ },
+ "Anorexia_Nervosa": {
+  "conditions": []
+ },
+ "Anxiety_disorder": {
+  "conditions": []
+ },
+ "Arrhythmia": {
+  "conditions": []
+ },
+ "Asthma": {
+  "conditions": []
+ },
+ "Atherosclerosis": {
+  "conditions": []
+ },
+ "Atrial_Fibrillation": {
+  "conditions": []
+ },
+ "Autism_spectrum_disorder_(ASD)": {
+  "conditions": []
+ },
+ "Autoinflammatory_Disorders": {
+  "conditions": []
+ },
+ "Bile_Duct_Cancer": {
+  "conditions": []
+ },
+ "Bipolar_disorder": {
+  "conditions": []
+ },
+ "Bladder_Cancer": {
+  "conditions": []
+ },
+ "Bone_Density": {
+  "conditions": []
+ },
+ "Breast_Cancer": {
+  "conditions": []
+ },
+ "Brugada_Syndrome": {
+  "conditions": []
+ },
+ "COVID-19": {
+  "conditions": []
+ },
+ "Canavan_Disease": {
+  "conditions": []
+ },
+ "Cardiovascular_Disease": {
+  "conditions": []
+ },
+ "Celiac_Disease": {
+  "conditions": []
+ },
+ "Cervical_Cancer": {
+  "conditions": []
+ },
+ "Chronic_Fatigue_Syndrome": {
+  "conditions": []
+ },
+ "Chronic_kidney_disease": {
+  "conditions": []
+ },
+ "Chronic_obstructive_pulmonary_disease_(COPD)": {
+  "conditions": []
+ },
+ "Colon_and_Rectal_Cancer": {
+  "conditions": []
+ },
+ "Congestive_heart_failure": {
+  "conditions": []
+ },
+ "Coronary_artery_disease": {
+  "conditions": []
+ },
+ "Craniosynostosis": {
+  "conditions": []
+ },
+ "Creutzfeldt-Jakob_Disease": {
+  "conditions": []
+ },
+ "Crohns_Disease": {
+  "conditions": []
+ },
+ "Cystic_Fibrosis": {
+  "conditions": []
+ },
+ "Depression": {
+  "conditions": []
+ },
+ "Duchenne_Muscular_Dystrophy": {
+  "conditions": []
+ },
+ "Eczema": {
+  "conditions": []
+ },
+ "Endometrioid_Cancer": {
+  "conditions": []
+ },
+ "Endometriosis": {
+  "conditions": []
+ },
+ "Epilepsy": {
+  "conditions": []
+ },
+ "Esophageal_Cancer": {
+  "conditions": []
+ },
+ "Essential_Thrombocythemia": {
+  "conditions": []
+ },
+ "Fibromyalgia": {
+  "conditions": []
+ },
+ "Gastroesophageal_reflux_disease_(GERD)": {
+  "conditions": []
+ },
+ "Gaucher_Disease": {
+  "conditions": []
+ },
+ "Generalized_Anxiety_Disorder": {
+  "conditions": []
+ },
+ "Glioblastoma": {
+  "conditions": []
+ },
+ "Glucocorticoid_Sensitivity": {
+  "conditions": []
+ },
+ "HIV_Resistance": {
+  "conditions": []
+ },
+ "Head_and_Neck_Cancer": {
+  "conditions": []
+ },
+ "Heart_rate": {
+  "conditions": []
+ },
+ "Height": {
+  "conditions": []
+ },
+ "Hemochromatosis": {
+  "conditions": []
+ },
+ "Hepatitis": {
+  "conditions": []
+ },
+ "High-Density_Lipoprotein_Deficiency": {
+  "conditions": []
+ },
+ "Huntingtons_Disease": {
+  "conditions": []
+ },
+ "Hutchinson-Gilford_Progeria_Syndrome": {
+  "conditions": []
+ },
+ "Hypertension": {
+  "conditions": []
+ },
+ "Hypertrophic_Cardiomyopathy": {
+  "conditions": []
+ },
+ "Hypothyroidism": {
+  "conditions": []
+ },
+ "Insomnia": {
+  "conditions": []
+ },
+ "Intellectual_Disability": {
+  "conditions": []
+ },
+ "Irritable_bowel_syndrome_(IBS)": {
+  "conditions": []
+ },
+ "Kidney_Chromophobe": {
+  "conditions": []
+ },
+ "Kidney_Clear_Cell_Carcinoma": {
+  "conditions": []
+ },
+ "Kidney_Papillary_Cell_Carcinoma": {
+  "conditions": []
+ },
+ "Kidney_stones": {
+  "conditions": []
+ },
+ "LDL_Cholesterol_Levels": {
+  "conditions": []
+ },
+ "Lactose_Intolerance": {
+  "conditions": []
+ },
+ "Large_B-cell_Lymphoma": {
+  "conditions": []
+ },
+ "Liver_Cancer": {
+  "conditions": []
+ },
+ "Liver_cirrhosis": {
+  "conditions": []
+ },
+ "Longevity": {
+  "conditions": []
+ },
+ "Lower_Grade_Glioma": {
+  "conditions": []
+ },
+ "Lung_Cancer": {
+  "conditions": []
+ },
+ "Lupus_(Systemic_Lupus_Erythematosus)": {
+  "conditions": []
+ },
+ "Melanoma": {
+  "conditions": []
+ },
+ "Mesothelioma": {
+  "conditions": []
+ },
+ "Metabolic_Rate": {
+  "conditions": []
+ },
+ "Migraine": {
+  "conditions": []
+ },
+ "Mitochondrial_Disorders": {
+  "conditions": []
+ },
+ "Multiple_Endocrine_Neoplasia_Type_2": {
+  "conditions": []
+ },
+ "Multiple_sclerosis": {
+  "conditions": []
+ },
+ "Obesity": {
+  "conditions": []
+ },
+ "Obsessive-Compulsive_Disorder": {
+  "conditions": []
+ },
+ "Obstructive_sleep_apnea": {
+  "conditions": []
+ },
+ "Ocular_Melanomas": {
+  "conditions": []
+ },
+ "Osteoarthritis": {
+  "conditions": []
+ },
+ "Osteoporosis": {
+  "conditions": []
+ },
+ "Ovarian_Cancer": {
+  "conditions": []
+ },
+ "Pancreatic_Cancer": {
+  "conditions": []
+ },
+ "Parkinsons_Disease": {
+  "conditions": []
+ },
+ "Peptic_ulcer_disease": {
+  "conditions": []
+ },
+ "Pheochromocytoma_and_Paraganglioma": {
+  "conditions": []
+ },
+ "Polycystic_Kidney_Disease": {
+  "conditions": []
+ },
+ "Polycystic_Ovary_Syndrome": {
+  "conditions": []
+ },
+ "Post-Traumatic_Stress_Disorder": {
+  "conditions": []
+ },
+ "Prostate_Cancer": {
+  "conditions": []
+ },
+ "Psoriasis": {
+  "conditions": []
+ },
+ "Psoriatic_Arthritis": {
+  "conditions": []
+ },
+ "Rectal_Cancer": {
+  "conditions": []
+ },
+ "Red_Hair": {
+  "conditions": []
+ },
+ "Retinoblastoma": {
+  "conditions": []
+ },
+ "Rheumatoid_Arthritis": {
+  "conditions": []
+ },
+ "Sarcoma": {
+  "conditions": []
+ },
+ "Schizophrenia": {
+  "conditions": []
+ },
+ "Sickle_Cell_Anemia": {
+  "conditions": []
+ },
+ "Sj\u00f6grens_Syndrome": {
+  "conditions": []
+ },
+ "Stomach_Cancer": {
+  "conditions": []
+ },
+ "Stroke": {
+  "conditions": []
+ },
+ "Substance_Use_Disorder": {
+  "conditions": []
+ },
+ "Telomere_Length": {
+  "conditions": []
+ },
+ "Testicular_Cancer": {
+  "conditions": []
+ },
+ "Thymoma": {
+  "conditions": []
+ },
+ "Thyroid_Cancer": {
+  "conditions": []
+ },
+ "Type_1_Diabetes": {
+  "conditions": []
+ },
+ "Type_2_Diabetes": {
+  "conditions": []
+ },
+ "Underweight": {
+  "conditions": []
+ },
+ "Uterine_Carcinosarcoma": {
+  "conditions": []
+ },
+ "Uterine_Corpus_Endometrial_Carcinoma": {
+  "conditions": []
+ },
+ "Vitamin_D_Levels": {
+  "conditions": []
+ },
+ "Von_Hippel_Lindau": {
+  "conditions": []
+ },
+ "Von_Willebrand_Disease": {
+  "conditions": []
+ },
+ "Werner_Syndrome": {
+  "conditions": []
+ },
+ "X-Linked_Lymphoproliferative_Syndrome": {
+  "conditions": []
+ },
+ "lower_grade_glioma_and_glioblastoma": {
+  "conditions": []
+ }
+}

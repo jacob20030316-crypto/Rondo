@@ -1,0 +1,18 @@
+{
+ "pair_id": "COVID-19||Fibromyalgia",
+ "programme": "DMTF1, PBRM1, PATZ1 and ZNF331 converge on the same small stress-checkpoint gene set — CDKN2A/CDKN1A and TP53's apoptotic arm. DMTF1 is the canonical transcriptional activator of CDKN2A(ARF), which stabilizes p53; DMTF1 and PBRM1 (a PBAF/SWI-SNF subunit) both also target CDKN1A/p21; PATZ1 and ZNF331 target TP53 itself along with its apoptotic effectors BAX, BBC3(PUMA) and PMAIP1(NOXA). Together this reads as an ARF-p53-p21 checkpoint that halts the cell cycle and, if sustained, tips cells toward apoptosis.",
+ "carrying_factors": [
+  "DMTF1",
+  "PBRM1",
+  "PATZ1",
+  "ZNF331"
+ ],
+ "role_in_a": "If active in COVID-19 blood, this checkpoint would drive arrest and apoptosis of circulating lymphocytes/myeloid cells — consistent in kind with the lymphopenia widely described in severe SARS-CoV-2 infection — but none of the four carrying factors has an Open Targets association or a relevant retrieved paper for COVID-19 here; this is a plausibility argument, not a documented one.",
+ "role_in_b": "Fibromyalgia has no comparable literature in the material retrieved connecting a peripheral-blood p53/ARF checkpoint to its pathophysiology; fibromyalgia is conventionally framed around central sensitization rather than blood-cell stress signaling, so this role is speculative rather than expected.",
+ "shared_axis": "If both conditions impose sustained cellular stress on circulating blood cells — viral in COVID-19, chronic/oxidative in fibromyalgia — the same ARF-p53-p21 checkpoint could be engaged independently in each, producing convergent transcription-factor activity without a shared trigger. Nothing in the retrieved record states this connection for the pair; it follows from the module's known biology, not from evidence about these two diseases together.",
+ "verdict": "unexpected",
+ "support_strength": "weak",
+ "reasoning": "The four carrying factors are not an arbitrary co-occurrence — each has a textbook role feeding the same ARF/p53/p21/BAX-PUMA-NOXA axis — so the programme is real and nameable. But the record in front of me is silent on it: no Open Targets association for any of the four in either disease, no paper retrieved for DMTF1 or ZNF331 in either disease, PBRM1's two hits are about pneumonia and renal cell carcinoma (its canonical tumor-suppressor role, unrelated to this pair), and PATZ1 has only a mid-range COVID-19 percentile (0.39) with nothing for fibromyalgia.",
+ "support": "none found for the carrying factors (DMTF1, PBRM1, PATZ1, ZNF331) in either disease beyond PATZ1's Open Targets percentile 0.3879 in COVID-19, which has no accompanying text. The only retrieved hits anywhere in the set belong to non-carrying factors and do not bear on this programme: PMID 41210966 places GBX2 in post-COVID endothelial progenitor transcriptomics; PMID 42093711 and PMID 39425488 concern acute intermittent porphyria, which shares the AIP gene symbol by name collision, not by function.",
+ "how_to_falsify": "In matched peripheral blood samples from COVID-19 and fibromyalgia patient groups, measure p53 pathway activation (phospho-p53, p21 protein, cleaved PARP) in lymphocytes/monocytes and test DMTF1, PBRM1, PATZ1 and ZNF331 binding at CDKN2A, CDKN1A, TP53, BAX, BBC3 and PMAIP1 by ChIP-qPCR or ATAC footprinting. No coordinated checkpoint activation, or no TF occupancy at these loci in either patient group, would refute the account."
+}
