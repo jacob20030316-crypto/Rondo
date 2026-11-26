@@ -36,7 +36,7 @@ export GRN_DATA=/path/to/Data    # outputs (default: ./Data)
 ```
 
 The cohorts are available
-[here](https://drive.google.com/drive/folders/1kxHOyW5wNnY3Rk15xwLaM7ZZS01wGzRO?usp=drive_link).
+[here](https://drive.google.com/drive/folders/1GLVwB3fkEd-sYcZfp2kKnSrzIlNElf-X?usp=sharing).
 The pipeline also reads CollecTRI, the pySCENIC motif databases, UBERON, Open
 Targets and the ChEA3 ReMap library from `Data/03_resources` and
 `Data/04_external`; `python run.py paths` lists every expected file and whether
